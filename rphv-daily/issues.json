@@ -4,6 +4,118 @@
   "version": "web-preview-1",
   "issues": [
     {
+      "number": "033",
+      "date": "2026-11-29",
+      "status": "draft",
+      "category": "OPERATIONS INTELLIGENCE",
+      "featureDesk": "SERVICE",
+      "title": "Flex-fuel hybrids arrive. Is your dealership ready to explain and support them?",
+      "summary": "Toyota's new flex-fuel Innova HyCross highlights the need for model-specific fuel guidance, competent service teams and accurate ownership-cost communication.",
+      "sourceNote": "Toyota Kirloskar Motor, 25 November 2026; India-market launch on 25 November and announced booking start on 26 November. Product announcement, not sales data.",
+      "metrics": [
+        {
+          "value": "E20–E85",
+          "label": "Announced fuel-blend compatibility",
+          "context": "New flex-fuel hybrid only; not all HyCross vehicles"
+        },
+        {
+          "value": "2.0 L",
+          "label": "Flex-fuel engine displacement",
+          "context": "Manufacturer specification; strong hybrid powertrain"
+        },
+        {
+          "value": "26 NOV",
+          "label": "Announced booking start",
+          "context": "2026 • India"
+        }
+      ],
+      "reportingType": "OEM product announcement and specifications; no wholesale, retail registration, survey or actual booking counts.",
+      "intro": [
+        "Toyota Kirloskar Motor announced the updated Innova HyCross flex-fuel strong hybrid on 25 November 2026, with booking commencement scheduled for 26 November. Toyota specifies a 2.0-litre engine and compatibility with petrol-ethanol blends from E20 through E85 for the new flex-fuel hybrid.",
+        "The existing GX gasoline grade continues separately, according to the same release. This distinction matters: the new hybrid's fuel compatibility cannot be assumed for older vehicles or other variants."
+      ],
+      "interpretation": {
+        "heading": "Make product knowledge a controlled process",
+        "points": [
+          "Create a variant-specific fuel and warranty reference using the current manufacturer documentation; do not extrapolate from a launch headline.",
+          "Verify staff competence, diagnostic coverage and VIN-specific parts before promising service work.",
+          "Use transparent local fuel-price and usage assumptions for ownership-cost estimates; do not promise universal savings or local E85 availability."
+        ]
+      },
+      "desks": [
+        {
+          "slug": "sales",
+          "name": "SALES",
+          "number": "01",
+          "headline": "Explain the exact powertrain",
+          "check": "Sample new-model enquiries; confirm the adviser recorded the exact grade and explained approved fuel compatibility using OEM documents.",
+          "metric": "Enquiries with documented grade-specific fuel briefing ÷ new-model enquiries sampled (%)",
+          "rationale": "Prevent unsupported compatibility promises."
+        },
+        {
+          "slug": "service",
+          "name": "SERVICE",
+          "number": "02",
+          "headline": "Verify technical readiness",
+          "check": "Review scheduled hybrid jobs for documented technician competence, correct diagnostic coverage and authorised repair or referral route.",
+          "metric": "Jobs with verified competence, tools and repair/referral route ÷ hybrid jobs reviewed (%)",
+          "rationale": "Avoid accepting specialist work beyond available capability."
+        },
+        {
+          "slug": "spares",
+          "name": "SPARES",
+          "number": "03",
+          "headline": "Check VIN-specific fitment",
+          "check": "Review planned fuel-system and hybrid component orders against the current OEM catalogue and supplier ETA.",
+          "metric": "VIN-verified lines with confirmed ETA ÷ relevant part lines reviewed (%)",
+          "rationale": "Prevent ordering incompatible components."
+        },
+        {
+          "slug": "used-cars",
+          "name": "USED CARS",
+          "number": "04",
+          "headline": "Check model-year evidence",
+          "check": "Document VIN, grade, applicable fuel specification, battery-condition evidence where available and warranty status before valuation.",
+          "metric": "Hybrid appraisals with all required evidence ÷ hybrid appraisals reviewed (%)",
+          "rationale": "Avoid assigning a new-model specification to older stock."
+        },
+        {
+          "slug": "accounts",
+          "name": "ACCOUNTS",
+          "number": "05",
+          "headline": "Audit ownership-cost claims",
+          "check": "Review customer cost illustrations for dated local fuel prices, stated distance, explicit efficiency assumptions and approval.",
+          "metric": "Cost illustrations with documented assumptions and approval ÷ illustrations reviewed (%)",
+          "rationale": "Prevent hypothetical savings being presented as guaranteed outcomes."
+        }
+      ],
+      "huddleTitle": "One hybrid enquiry. Five evidence checks.",
+      "huddleSummary": "Choose one real or training-case hybrid enquiry. Finish with Ready/Hold, a named owner, deadline and next customer update. No physical high-voltage work is involved.",
+      "huddle": [
+        "0–3 min: SALES confirms exact grade and approved fuel guidance.",
+        "3–6 min: SERVICE checks competence, tooling and referral route.",
+        "6–9 min: SPARES verifies one relevant component using the current catalogue.",
+        "9–12 min: USED CARS reviews a linked exchange or sample hybrid appraisal.",
+        "12–15 min: ACCOUNTS audits cost assumptions; record decision, owner and deadline."
+      ],
+      "limitations": [
+        "Specifications and booking timing are manufacturer statements for the new India-market flex-fuel hybrid, not independent test results or observed transactions. Local fuel availability and realised demand are not established.",
+        "The launch release contains a duplicated lakh unit in its price prose; its price table is clearer, but pricing is deliberately omitted. Its fuel-economy figure is also omitted because the accessible text does not clearly explain the marked test footnote.",
+        "No first-in-India superlative, quantified savings or emissions benefits are claimed. All desk checks are RPHV recommendations. Percentage KPIs use a consistent reviewed cohort; zero denominator is N/A."
+      ],
+      "sources": [
+        {
+          "publisher": "Toyota Kirloskar Motor",
+          "title": "Toyota Kirloskar Motor Launches the All-New Innova HyCross - India's First Flex Hybrid Electric Vehicle",
+          "published": "2026-11-25",
+          "period": "India launch 2026-11-25; announced booking start 2026-11-26",
+          "type": "Primary OEM launch release; manufacturer specifications",
+          "url": "https://www.toyotabharat.com/news/2026/toyota-kirloskar-motor-launches-the-all-new-innova-hycross-indias-first-flex-hybrid-electric-vehicle.html"
+        }
+      ],
+      "corrections": []
+    },
+    {
       "number": "032",
       "date": "2026-11-28",
       "status": "draft",
