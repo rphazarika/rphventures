@@ -4,6 +4,118 @@
   "version": "web-preview-1",
   "issues": [
     {
+      "number": "034",
+      "date": "2026-11-30",
+      "status": "draft",
+      "category": "OPERATIONS INTELLIGENCE",
+      "featureDesk": "SPARES",
+      "title": "Manufacturing investment is rising. Can your parts supply keep pace?",
+      "summary": "India’s PLI-Auto progress is a reminder to prepare for new components and technologies without assuming that factory investment guarantees local parts availability.",
+      "sourceNote": "Ministry of Heavy Industries via PIB, 25 November 2026; FY2026–27 disbursements through 25 November; cumulative applicant-reported investment through 30 September 2026.",
+      "metrics": [
+        {
+          "value": "₹4,385.28 cr",
+          "label": "FY2026–27 incentive disbursement",
+          "context": "1 April–25 November 2026; PLI-Auto scheme"
+        },
+        {
+          "value": "₹52,806 cr",
+          "label": "Cumulative reported investment",
+          "context": "Approved applicants; through 30 September 2026"
+        },
+        {
+          "value": "₹42,500 cr",
+          "label": "Scheme investment target",
+          "context": "Target, not actual expenditure"
+        }
+      ],
+      "reportingType": "Government scheme progress report; incentive payments and applicant-reported investment, not OEM wholesales, retail registrations or survey responses.",
+      "intro": [
+        "On 25 November 2026 the Ministry of Heavy Industries reported ₹4,385.28 crore in PLI-Auto incentive payments during FY2026–27 up to that date.",
+        "Approved applicants reported cumulative investment of ₹52,806 crore through 30 September 2026, above the scheme's ₹42,500 crore investment target. The different cutoffs and measures must be kept separate."
+      ],
+      "interpretation": {
+        "heading": "Convert manufacturing signals into supply-chain readiness",
+        "points": [
+          "Do not infer local stock availability or shorter lead times from national manufacturing investment.",
+          "Build a VIN-linked parts exception register and verify fitment, supersessions, supplier commitments and repair alternatives authorised by the OEM.",
+          "At month-end, distinguish genuine customer-backed demand from speculative inventory purchases; do not assume a manufacturer incentive will reduce a dealer's purchase price."
+        ]
+      },
+      "desks": [
+        {
+          "slug": "sales",
+          "name": "SALES",
+          "number": "01",
+          "headline": "Promise only confirmed accessories",
+          "check": "Review December delivery bookings with accessories; verify compatibility and a dated supply commitment before promising fitment.",
+          "metric": "Bookings with all accessory lines confirmed ÷ accessory-linked bookings reviewed (%)",
+          "rationale": "Avoid handover delays caused by unverified promises."
+        },
+        {
+          "slug": "service",
+          "name": "SERVICE",
+          "number": "02",
+          "headline": "Expose parts-blocked repairs",
+          "check": "Review open repair orders blocked by unavailable parts; record the blocked-since date, owner and next customer update.",
+          "metric": "Parts-blocked open ROs older than 48 hours (count)",
+          "rationale": "Make waiting time visible before adding workshop capacity."
+        },
+        {
+          "slug": "spares",
+          "name": "SPARES",
+          "number": "03",
+          "headline": "Verify the supply commitment",
+          "check": "Review outstanding critical part lines for VIN fitment, valid supersession and supplier-confirmed ETA.",
+          "metric": "Lines passing all three checks ÷ critical open part lines reviewed (%)",
+          "rationale": "Reduce wrong-part orders and unreliable arrival promises."
+        },
+        {
+          "slug": "used-cars",
+          "name": "USED CARS",
+          "number": "04",
+          "headline": "Cost refurbishment before buying",
+          "check": "For acquisitions needing repair, verify parts prices and expected lead time before approving the offer.",
+          "metric": "Acquisitions with documented parts cost and ETA ÷ repair-required acquisitions reviewed (%)",
+          "rationale": "Protect resale contribution and avoid idle stock."
+        },
+        {
+          "slug": "accounts",
+          "name": "ACCOUNTS",
+          "number": "05",
+          "headline": "Control purchase commitments",
+          "check": "Match open parts purchase orders to approved demand, expected receipts and available cash; investigate exceptions.",
+          "metric": "Value of open parts POs lacking demand or cash approval (₹, ex-GST; count each PO line once)",
+          "rationale": "Prevent unnecessary commitments from consuming working capital."
+        }
+      ],
+      "huddleTitle": "One critical part. Five evidence checks.",
+      "huddleSummary": "Select one genuinely delayed part linked to a repair, delivery or refurbishment. Record an Order/Expedite/Hold decision, owner, deadline and next customer update.",
+      "huddle": [
+        "0–3 min: SALES checks any linked delivery or accessory promise.",
+        "3–6 min: SERVICE verifies the affected repair and waiting time.",
+        "6–9 min: SPARES checks VIN, supersession and supplier-confirmed ETA.",
+        "9–12 min: USED CARS assesses any linked refurbishment or a sample affected acquisition.",
+        "12–15 min: ACCOUNTS checks purchase authority and cash exposure; record action and owner."
+      ],
+      "limitations": [
+        "The figures concern India's PLI-Auto scheme, not the whole automotive industry. Investment is reported by approved applicants; independent audit status and applicant-level breakdown are not stated in this release.",
+        "The investment target is not a time-matched actual. Incentive payments and investment are different measures with different cutoffs; no ratio between them is claimed.",
+        "The release does not establish dealer-level part fill rates, retail demand, prices or profitability. No wholesale or registration volumes are claimed. Desk KPIs are RPHV recommendations; zero denominators are N/A."
+      ],
+      "sources": [
+        {
+          "publisher": "Ministry of Heavy Industries / Press Information Bureau",
+          "title": "PLI Scheme for Automobile and Auto Component Industry Records ₹4,385.28 Crore Incentive Disbursement in FY 2026–27",
+          "published": "2026-11-25",
+          "period": "FY2026–27 through 2026-11-25 (payments); cumulative through 2026-09-30 (investment); scheme target",
+          "type": "Primary government scheme progress report",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341207&lang=1&reg=3"
+        }
+      ],
+      "corrections": []
+    },
+    {
       "number": "033",
       "date": "2026-11-29",
       "status": "draft",
