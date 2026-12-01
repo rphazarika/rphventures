@@ -4,6 +4,127 @@
   "version": "web-preview-1",
   "issues": [
     {
+      "number": "035",
+      "date": "2026-12-01",
+      "status": "draft",
+      "category": "REGULATORY INTELLIGENCE",
+      "featureDesk": "SERVICE",
+      "title": "PUC validity is changing. Is your customer reminder system ready?",
+      "summary": "MoRTH's November update links emission-certificate validity to Bharat Stage, registration category and vehicle age. Audit actual expiry dates before changing customer reminders.",
+      "sourceNote": "MoRTH via PIB, 19 November 2026; G.S.R. 991(E), dated 13 November, Gazette issue dated 16 November 2026 (mirrored copy). No statistical reporting period; regulatory change.",
+      "metrics": [
+        {
+          "value": "3 years",
+          "label": "BS-VI non-transport",
+          "context": "Up to 6 years from first registration; renewal schedule"
+        },
+        {
+          "value": "2 years",
+          "label": "BS-VI transport",
+          "context": "Up to 6 years from first registration; renewal schedule"
+        },
+        {
+          "value": "3 / 6 months",
+          "label": "BS-I–III / BS-IV",
+          "context": "Respective certificate validity periods"
+        }
+      ],
+      "reportingType": "Central motor vehicle rule amendment, not market transactions, survey, registrations or manufacturer wholesales.",
+      "intro": [
+        "MoRTH's 19 November 2026 update describes a revised PUC certificate schedule under Rule 115. The Gazette copy of G.S.R. 991(E) lists three months for BS-I, II and III and six months for BS-IV.",
+        "For BS-VI, age is measured from first registration. Up to six years, the listed intervals are three years for non-transport and two years for transport vehicles. For both categories, above six through ten years the interval is one year; above ten years it is six months.",
+        "Pre-commencement certificates move to the revised schedule at their first renewal after commencement, not automatically. A renewal in the ten days before expiry starts from the existing expiry; a renewal after expiry starts on the renewal date."
+      ],
+      "interpretation": {
+        "heading": "Replace blanket reminders with verified vehicle-level records",
+        "points": [
+          "Keep the actual certificate expiry, first registration date, emission norm and transport category in the CRM; do not overwrite current expiry dates using a generic formula.",
+          "Separate emission-test reminders from OEM maintenance intervals. A longer PUC validity does not justify extending scheduled servicing.",
+          "Verify applicable rules and live certificate records before customer communication; route uncertain cases to the authorised testing centre."
+        ]
+      },
+      "desks": [
+        {
+          "slug": "sales",
+          "name": "SALES",
+          "number": "01",
+          "headline": "Record the right registration category",
+          "check": "Check the registration category, first registration date and emission norm against available documents before recording compliance advice.",
+          "metric": "Complete records ÷ applicable delivery files reviewed (%)",
+          "rationale": "Prevent generic compliance advice from becoming a customer promise."
+        },
+        {
+          "slug": "service",
+          "name": "SERVICE",
+          "number": "02",
+          "headline": "Audit the reminder calendar",
+          "check": "Compare actual PUC expiry with CRM reminders for applicable vehicles; preserve scheduled maintenance reminders separately.",
+          "metric": "Correct expiry and reminder records ÷ applicable service records sampled (%)",
+          "rationale": "Avoid premature or missed renewal reminders."
+        },
+        {
+          "slug": "spares",
+          "name": "SPARES",
+          "number": "03",
+          "headline": "Link emission parts to diagnosis",
+          "check": "For emission-related repair requests verify VIN fitment and an approved diagnostic finding before ordering.",
+          "metric": "Lines with both checks ÷ emission-related part requests reviewed (%)",
+          "rationale": "Avoid unnecessary or incorrect component replacement."
+        },
+        {
+          "slug": "used-cars",
+          "name": "USED CARS",
+          "number": "04",
+          "headline": "Verify certificate before handover",
+          "check": "Check actual certificate validity, registration category and any pending emission repair in applicable used-car files.",
+          "metric": "Complete compliance files ÷ applicable used-car handovers reviewed (%)",
+          "rationale": "Reduce avoidable compliance disputes."
+        },
+        {
+          "slug": "accounts",
+          "name": "ACCOUNTS",
+          "number": "05",
+          "headline": "Reconcile emission-related charges",
+          "check": "Match testing or repair charges to authorisation, invoice and receipt; distinguish third-party testing from workshop labour.",
+          "metric": "Unreconciled emission-related charges older than 7 days (count)",
+          "rationale": "Prevent unsupported charges and collection mismatches."
+        }
+      ],
+      "huddleTitle": "One vehicle, one verified expiry date",
+      "huddleSummary": "Select one applicable in-use vehicle. Compare its certificate and CRM record. Record Correct / Hold / Escalate, owner, deadline and next customer update.",
+      "huddle": [
+        "0–3 min: SALES checks registration date, category and emission norm.",
+        "3–6 min: SERVICE compares actual PUC expiry and reminder.",
+        "6–9 min: SPARES checks any linked emission repair part against diagnosis and VIN; otherwise record N/A.",
+        "9–12 min: USED CARS checks the linked appraisal or sample applicable handover.",
+        "12–15 min: ACCOUNTS checks any related charge and records action, owner and deadline."
+      ],
+      "limitations": [
+        "The PIB release uses the word proposed for the schedule despite describing an amendment. The mirrored Gazette text is a final rule and provides for commencement on Gazette publication; its cover issue is dated 16 November but its electronic identifier contains 19 November. Direct government Gazette URL timed out. Exact commencement and current state implementation must be verified before publication or customer advice; no exact effective date is asserted.",
+        "No automatic extension of existing certificates is claimed. Check actual expiry with the authorised agency; initial certificate requirements, exemptions, and state-specific implementation are not resolved here.",
+        "No market volumes, growth rates, emissions reductions or dealership benchmarks are claimed. Desk KPIs are RPHV recommendations; zero denominators are N/A."
+      ],
+      "sources": [
+        {
+          "publisher": "Ministry of Road Transport and Highways / PIB",
+          "title": "MoRTH Revises Validity Periods of PUC Certificates Based on Vehicle Age and Emission Standards",
+          "published": "2026-11-19",
+          "period": "Regulatory announcement; no statistical reporting period",
+          "type": "Primary ministry announcement",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338468&lang=1&reg=3"
+        },
+        {
+          "publisher": "Gazette of India / MoRTH (copy hosted by PolicyIndex)",
+          "title": "G.S.R. 991(E), Central Motor Vehicles (Sixteenth Amendment) Rules, 2026",
+          "published": "2026-11-16",
+          "period": "Notification dated 2026-11-13; Gazette cover dated 2026-11-16; electronic identifier CG-DL-E-19112026-278040; commencement verification pending",
+          "type": "Primary statutory text via third-party mirror, pages 1, 3–4; government-hosted copy inaccessible",
+          "url": "https://api.policyindex.ai/demo/egazettes_2026-11-18_m7ep6b_278040.pdf"
+        }
+      ],
+      "corrections": []
+    },
+    {
       "number": "034",
       "date": "2026-11-30",
       "status": "draft",
