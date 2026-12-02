@@ -4,6 +4,119 @@
   "version": "web-preview-1",
   "issues": [
     {
+      "number": "036",
+      "date": "2026-12-02",
+      "status": "draft",
+      "category": "MARKET INTELLIGENCE",
+      "featureDesk": "SALES",
+      "title": "Overall volumes rise. Is your stock mix following real demand?",
+      "summary": "Mahindra's November 2026 manufacturer sales grew 14% overall, while domestic utility vehicle volumes were nearly flat. Plan December by model-level demand, not a blended growth headline.",
+      "sourceNote": "Mahindra & Mahindra, 1 December 2026; November 2026 versus November 2025. Manufacturer-reported sales volumes, not customer retail registrations.",
+      "metrics": [
+        {
+          "value": "1,05,624",
+          "label": "Total reported vehicle sales",
+          "context": "November 2026 • including exports • +14% YoY (rounded)"
+        },
+        {
+          "value": "56,424",
+          "label": "Domestic utility vehicles",
+          "context": "November 2026 • versus 56,336 in November 2025 • +0.16% calculated"
+        },
+        {
+          "value": "17,385",
+          "label": "Domestic three-wheelers",
+          "context": "November 2026 • versus 8,568 in November 2025 • +103% rounded"
+        }
+      ],
+      "reportingType": "Monthly OEM-reported sales/dispatch volumes (wholesale context), not VAHAN customer retail registrations or survey results; audit/finality status not stated.",
+      "intro": [
+        "Mahindra's 1 December release reported 105,624 vehicles for November 2026, including 56,424 domestic utility vehicles, 27,275 domestic light commercial vehicles, 17,385 domestic three-wheelers and 4,540 exports. These four categories sum to the reported total.",
+        "Domestic utility vehicles increased by just 88 units versus November 2025 (0.16%, RPHV calculation using 56,336 as denominator). Domestic three-wheeler volumes increased by 103% on a rounded basis. The overall 14% growth therefore does not describe every segment.",
+        "The company attributed production disruption to holidays, planned maintenance and absenteeism. This is management commentary, not independent evidence of customer demand or dealer-level shortages."
+      ],
+      "interpretation": {
+        "heading": "Make December allocation decisions at model and variant level",
+        "points": [
+          "Reconcile opening stock, receipts, transfers, invoiced units, physical handovers and closing stock; track registrations separately.",
+          "Measure live bookings against unallocated VINs and supplier-confirmed inbound units. Do not assume national dispatch growth represents local demand.",
+          "Hold speculative orders where stock is ageing and booking evidence is weak; investigate genuine supply gaps before promising dates."
+        ]
+      },
+      "desks": [
+        {
+          "slug": "sales",
+          "name": "SALES",
+          "number": "01",
+          "headline": "Reconcile bookings with available vehicles",
+          "check": "Review December live bookings by model and variant; confirm customer intent, allocated VIN and arrival date.",
+          "metric": "Live bookings with confirmed VIN or dated inbound allocation ÷ live bookings reviewed (%)",
+          "rationale": "A national growth number does not allocate a car to a local customer."
+        },
+        {
+          "slug": "service",
+          "name": "SERVICE",
+          "number": "02",
+          "headline": "Protect the handover calendar",
+          "check": "Match the next seven days' planned deliveries against PDI slots, technician capacity and unresolved defects.",
+          "metric": "PDI-ready VINs ÷ VINs due for handover in the next 7 days (%)",
+          "rationale": "Do not let a workshop bottleneck turn allocation into a missed promise."
+        },
+        {
+          "slug": "spares",
+          "name": "SPARES",
+          "number": "03",
+          "headline": "Order for verified requirements",
+          "check": "Match accessory and maintenance-part purchase lines to confirmed bookings or documented consumption; check existing stock first.",
+          "metric": "Demand-backed lines ÷ proposed purchase lines reviewed (%)",
+          "rationale": "Avoid converting a broad growth headline into excess inventory."
+        },
+        {
+          "slug": "used-cars",
+          "name": "USED CARS",
+          "number": "04",
+          "headline": "Revalidate exchange commitments",
+          "check": "Check exchange valuation validity and outstanding finance on deals whose new-car arrival has moved.",
+          "metric": "Revalidated exchange files ÷ affected exchange files reviewed (%)",
+          "rationale": "Delayed allocation can change settlement and holding costs."
+        },
+        {
+          "slug": "accounts",
+          "name": "ACCOUNTS",
+          "number": "05",
+          "headline": "Expose funded stock without buyers",
+          "check": "List unallocated new vehicles aged 60 days or more; reconcile funded principal VIN by VIN.",
+          "metric": "Outstanding funded principal on unallocated new vehicles aged 60+ days (INR)",
+          "rationale": "Inventory funding exposure is not captured by wholesale volume."
+        }
+      ],
+      "huddleTitle": "One model, one allocation decision",
+      "huddleSummary": "Choose one model with ageing stock or an apparent shortage. Record Order / Transfer / Hold, evidence, owner, deadline and next customer update.",
+      "huddle": [
+        "0–3 min: SALES confirms live bookings and available VINs.",
+        "3–6 min: SERVICE checks PDI slots and defects.",
+        "6–9 min: SPARES confirms parts or accessory readiness.",
+        "9–12 min: USED CARS checks linked exchange validity; record N/A if none.",
+        "12–15 min: ACCOUNTS verifies funded exposure and records the decision, owner and deadline."
+      ],
+      "limitations": [
+        "Mahindra figures cover the company-defined auto sales scope: SUVs, LCVs below 3.5 tonnes, three-wheelers and exports; UV figures include Mahindra Electric Automobile Limited, and specified LCV, three-wheeler and export figures include Mahindra Last Mile Mobility Limited. The 2–3.5 tonne category includes Bolero Maxx PUP HD 1.9 and HD 2.0.",
+        "Comparison is calendar November 2026 versus November 2025. The 0.16% UV growth is calculated from 56,424 and 56,336; overall and three-wheeler growth are rounded as in the release. Final/audited status is not stated.",
+        "No nationwide retail registration, dealer profitability, market share or independently verified demand claim is made. The desk metrics are RPHV recommendations; zero denominators are N/A."
+      ],
+      "sources": [
+        {
+          "publisher": "Mahindra & Mahindra Limited",
+          "title": "Mahindra Auto clocks 56,424 SUVs and 1,05,624 total vehicle sales in November 2026",
+          "published": "2026-12-01",
+          "period": "2026-11-01 to 2026-11-30; comparison 2025-11-01 to 2025-11-30",
+          "type": "Primary OEM monthly sales release; original HTML tables and footnotes",
+          "url": "https://www.mahindra.com/news-room/press-release/en/mahindra-auto-clocks-56424-suvs-and-105624-total-vehicle-sales-in-november-2026"
+        }
+      ],
+      "corrections": []
+    },
+    {
       "number": "035",
       "date": "2026-12-01",
       "status": "draft",
