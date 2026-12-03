@@ -4,6 +4,119 @@
   "version": "web-preview-1",
   "issues": [
     {
+      "number": "037",
+      "date": "2026-12-03",
+      "status": "draft",
+      "category": "PEOPLE & PROCESS",
+      "featureDesk": "SERVICE",
+      "title": "Training attended is not competence demonstrated.",
+      "summary": "Maruti Suzuki's Gujarat training-lab expansion offers a timely reminder: dealership training should end with observed performance, not merely attendance.",
+      "sourceNote": "Maruti Suzuki India Limited, 30 November 2026; Gujarat lab expansion announcement and India-wide support snapshot as reported on that date. Annual training figure is a forward-looking estimate.",
+      "metrics": [
+        {
+          "value": "8",
+          "label": "Additional manufacturing labs",
+          "context": "Planned at Gujarat ITIs under the MoU"
+        },
+        {
+          "value": "~6,000",
+          "label": "Students per year",
+          "context": "Expected across Maruti-supported Gujarat labs after expansion, not actual graduates"
+        },
+        {
+          "value": "152",
+          "label": "ITIs supported nationwide",
+          "context": "Company-reported manufacturing and service trades, as of release"
+        }
+      ],
+      "reportingType": "OEM CSR programme announcement and reported institutional coverage; prospective annual training estimate, not audited completions, labour-market survey, wholesales or retail registrations.",
+      "intro": [
+        "On 30 November 2026, Maruti Suzuki announced an agreement with Gujarat's Directorate of Employment & Training to establish eight further Advanced Manufacturing Labs at industrial training institutes (ITIs). The company expects its Gujarat labs, following the expansion, to train approximately 6,000 students annually.",
+        "The programme uses practical manufacturing instruction, including welding, painting, machining, mechatronics and safety. Separately, the manufacturer reports supporting 152 ITIs across India in manufacturing and service-related trades.",
+        "The announcement concerns skills infrastructure, not evidence that dealership technician vacancies have been filled. It does not establish the number of job-ready graduates or placements."
+      ],
+      "interpretation": {
+        "heading": "Make competence visible before assigning independent work",
+        "points": [
+          "Create a role-wise skill matrix with a named assessor and date of last practical demonstration.",
+          "Use real work samples or safe simulations to assess accuracy; record retraining and reassessment for gaps.",
+          "Keep attendance, assessment results and authorisation to work independently as separate records. Follow OEM qualifications and safety requirements for specialist tasks."
+        ]
+      },
+      "desks": [
+        {
+          "slug": "sales",
+          "name": "SALES",
+          "number": "01",
+          "headline": "Test product knowledge",
+          "check": "Ask each consultant to demonstrate a variant comparison and explain one applicable warranty exclusion using current OEM documents.",
+          "metric": "Consultants passing the observed assessment ÷ consultants assessed (%)",
+          "rationale": "A correct explanation matters more than attendance at a product briefing."
+        },
+        {
+          "slug": "service",
+          "name": "SERVICE",
+          "number": "02",
+          "headline": "Assign work by demonstrated skill",
+          "check": "Review today's specialist repair orders against technician authorisation and current practical assessment records.",
+          "metric": "Specialist ROs assigned to authorised, assessed technicians ÷ specialist ROs reviewed (%)",
+          "rationale": "Control avoidable rework and unsafe task assignments."
+        },
+        {
+          "slug": "spares",
+          "name": "SPARES",
+          "number": "03",
+          "headline": "Verify catalogue skills",
+          "check": "Give staff a sample VIN and component request; assess correct fitment, supersession and stock lookup.",
+          "metric": "Correct sample lookups ÷ sample lookups assessed (%)",
+          "rationale": "Practical catalogue competence reduces incorrect issues."
+        },
+        {
+          "slug": "used-cars",
+          "name": "USED CARS",
+          "number": "04",
+          "headline": "Calibrate vehicle appraisals",
+          "check": "Have an appraiser and supervisor independently inspect the same sample vehicle and compare documented defects.",
+          "metric": "Defects correctly identified ÷ defects in supervisor-validated checklist (%)",
+          "rationale": "A repeatable inspection supports reliable valuation."
+        },
+        {
+          "slug": "accounts",
+          "name": "ACCOUNTS",
+          "number": "05",
+          "headline": "Measure training expenditure and outcomes",
+          "check": "Reconcile approved training expenses to attendance, assessments and named participants.",
+          "metric": "Training expenditure with completed assessment evidence ÷ total training expenditure reviewed (%)",
+          "rationale": "Track evidence of learning alongside cost, not training spend alone."
+        }
+      ],
+      "huddleTitle": "One skill gap, one observed demonstration",
+      "huddleSummary": "Each desk selects a safe work sample. Record Pass / Retrain / Supervise, assessor, owner and reassessment date. No live hazardous work during the huddle.",
+      "huddle": [
+        "0–3 min: SALES demonstrates one variant comparison.",
+        "3–6 min: SERVICE checks authorisation against one specialist RO; use records only.",
+        "6–9 min: SPARES completes one VIN-based catalogue lookup.",
+        "9–12 min: USED CARS compares a sample inspection against a validated checklist.",
+        "12–15 min: ACCOUNTS verifies training-cost evidence; record gaps, owners and reassessment dates."
+      ],
+      "limitations": [
+        "Eight labs are announced additions, not eight confirmed operational sites. The approximately 6,000 figure is expected annual training across Maruti-supported Gujarat labs after expansion, not observed annual completions or placements; no start date or methodology is specified.",
+        "152 is the company-reported nationwide count of supported ITIs across manufacturing and service trades, not the number of Gujarat labs or dealership training centres. The release does not specify independent audit status.",
+        "No wholesale, registration, survey, employment placement, wage, productivity or dealer-level outcome claim is made. All desk metrics are RPHV recommendations; zero denominators are N/A."
+      ],
+      "sources": [
+        {
+          "publisher": "Maruti Suzuki India Limited",
+          "title": "Maruti Suzuki signs MoU with Government of Gujarat to set up 8 new Advanced Manufacturing Labs at Industrial Training Institutes",
+          "published": "2026-11-30",
+          "period": "Agreement announcement and support snapshot reported 2026-11-30; prospective annual training after expansion, start date unspecified",
+          "type": "Primary OEM press release; dated original PDF inspected, pages 1–2",
+          "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2026/november/maruti-suzuki-signs-mou-with-govt-of-gujarat-to-set-up-8-advanced-manufacturing-labs-at-itis.pdf"
+        }
+      ],
+      "corrections": []
+    },
+    {
       "number": "036",
       "date": "2026-12-02",
       "status": "draft",
