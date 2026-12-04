@@ -4,6 +4,119 @@
   "version": "web-preview-1",
   "issues": [
     {
+      "number": "038",
+      "date": "2026-12-04",
+      "status": "draft",
+      "category": "CUSTOMER LIFECYCLE",
+      "featureDesk": "SERVICE",
+      "title": "A vehicle sold is a relationship to maintain.",
+      "summary": "Hyundai's cumulative domestic sales milestone is a reminder to turn delivery records into reliable, consent-based ownership support rather than assume that past sales guarantee future workshop visits.",
+      "sourceNote": "Hyundai Motor India Limited, 3 December 2026; cumulative domestic sales since inception through the announcement and India network snapshot as reported on that date.",
+      "metrics": [
+        {
+          "value": "100 lakh",
+          "label": "Cumulative domestic vehicle sales",
+          "context": "10 million units since inception; OEM-reported, not active vehicle parc"
+        },
+        {
+          "value": "1,550+",
+          "label": "Sales touchpoints",
+          "context": "India network snapshot as reported 3 Dec 2026"
+        },
+        {
+          "value": "1,700+",
+          "label": "Service touchpoints",
+          "context": "India network snapshot as reported 3 Dec 2026"
+        }
+      ],
+      "reportingType": "OEM-reported cumulative domestic sales and network footprint; sales basis is not explicitly defined as wholesale or retail in this release. Not VAHAN registrations, unique households, active vehicles or a survey.",
+      "intro": [
+        "On 3 December 2026, Hyundai Motor India announced cumulative domestic sales of 10 million vehicles since inception, identifying the BAYON as its milestone vehicle.",
+        "The company also reported more than 1,550 sales and more than 1,700 service touchpoints across India. These are network counts, not measures of service capacity or performance.",
+        "A historical sales total cannot tell a dealership how many vehicles remain in use, who owns them now or how many customers are due for service."
+      ],
+      "interpretation": {
+        "heading": "Build a reliable ownership record, not just a sales database",
+        "points": [
+          "Connect delivery records to service history using the VIN and verified ownership details; avoid duplicate records.",
+          "Use OEM maintenance schedules, actual service history and customer consent to prioritise reminders.",
+          "Track due customers through contact, appointment and completed service, with clear responsibility for exceptions."
+        ]
+      },
+      "desks": [
+        {
+          "slug": "sales",
+          "name": "SALES",
+          "number": "01",
+          "headline": "Complete the ownership handover",
+          "check": "Review recent deliveries for VIN, verified contact details, communication preference and documented first-service guidance.",
+          "metric": "Deliveries meeting all four checks ÷ deliveries reviewed (%)",
+          "rationale": "A clean handover supports accurate aftersales follow-up."
+        },
+        {
+          "slug": "service",
+          "name": "SERVICE",
+          "number": "02",
+          "headline": "Recover overdue service visits",
+          "check": "Review customers due for scheduled service this month using OEM schedules; exclude known sold vehicles and respect communication preferences.",
+          "metric": "Eligible due VINs completing scheduled service this month ÷ eligible VINs due this month (%)",
+          "rationale": "Measure actual visits rather than call volume."
+        },
+        {
+          "slug": "spares",
+          "name": "SPARES",
+          "number": "03",
+          "headline": "Prepare parts before appointments",
+          "check": "Match confirmed maintenance appointments to VIN-specific required parts and reserve complete kits.",
+          "metric": "Confirmed maintenance appointments with complete kits reserved ÷ confirmed appointments reviewed (%)",
+          "rationale": "Reduce avoidable repeat visits and delays."
+        },
+        {
+          "slug": "used-cars",
+          "name": "USED CARS",
+          "number": "04",
+          "headline": "Update ownership after exchange",
+          "check": "Review completed exchanges and record verified ownership or transfer status, suppressing obsolete owner reminders.",
+          "metric": "Completed exchange records with verified ownership or transfer status ÷ completed exchange records reviewed (%)",
+          "rationale": "Avoid sending reminders to former owners."
+        },
+        {
+          "slug": "accounts",
+          "name": "ACCOUNTS",
+          "number": "05",
+          "headline": "Reconcile service-plan liabilities",
+          "check": "Match active prepaid service plans to VIN, receipts, remaining entitlement and ledger balance.",
+          "metric": "Unreconciled active service-plan records (count)",
+          "rationale": "Prevent billing errors and missed contractual obligations."
+        }
+      ],
+      "huddleTitle": "One VIN. One reliable ownership record.",
+      "huddleSummary": "Pick one due-service VIN and review only authorised records. Record discrepancies, named owner, corrective action and deadline; contact the customer only via permitted channels.",
+      "huddle": [
+        "0–3 min: SALES checks original delivery and contact preferences.",
+        "3–6 min: SERVICE confirms due status and previous maintenance.",
+        "6–9 min: SPARES checks required parts against the VIN.",
+        "9–12 min: USED CARS verifies any recorded exchange or ownership change.",
+        "12–15 min: ACCOUNTS checks any prepaid plan entitlement; assign an owner and deadline for each discrepancy."
+      ],
+      "limitations": [
+        "The 10 million figure covers cumulative domestic sales since inception, not distinct customers, registered vehicles currently on the road or customer retail registrations. The release does not define the sales accounting basis or independent audit status.",
+        "Network figures are rounded lower-bound counts reported by HMIL; touchpoints need not be distinct full-service dealerships. Exact snapshot measurement date beyond the release is unspecified.",
+        "Customer-profile percentages are omitted because the underlying cohort and observation window are not specified. No retention, profitability, capacity or national market-share claim is made. Desk metrics are RPHV recommendations; zero denominators are N/A."
+      ],
+      "sources": [
+        {
+          "publisher": "Hyundai Motor India Limited",
+          "title": "Hyundai Motor India Drives Happiness to 10 Million Indian Families",
+          "published": "2026-12-03",
+          "period": "Cumulative domestic sales since inception through milestone announced 2026-12-03; India network snapshot reported on that date",
+          "type": "Primary OEM press release; cumulative sales and network counts, sales basis unspecified",
+          "url": "https://www.hyundai.com/in/en/hyundai-story/media-center/press-release/hmi-drives-happiness-10million-indian-families"
+        }
+      ],
+      "corrections": []
+    },
+    {
       "number": "037",
       "date": "2026-12-03",
       "status": "draft",
