@@ -4,6 +4,118 @@
   "version": "web-preview-1",
   "issues": [
     {
+      "number": "039",
+      "date": "2026-12-05",
+      "status": "draft",
+      "category": "AFTERSALES",
+      "featureDesk": "SERVICE",
+      "title": "A free inspection should build trust, not surprise bills.",
+      "summary": "Maruti Suzuki's winter campaign offers a timely reminder to separate preventive inspection, documented findings and customer-authorised repairs.",
+      "sourceNote": "Maruti Suzuki India Limited, 3 December 2026; announced campaign period 3 December 2026–4 January 2027, authorised workshops across India.",
+      "metrics": [
+        {
+          "value": "3 DEC",
+          "label": "Campaign start",
+          "context": "2026; announced"
+        },
+        {
+          "value": "4 JAN",
+          "label": "Campaign end",
+          "context": "2027; announced"
+        },
+        {
+          "value": "33 days",
+          "label": "Scheduled duration",
+          "context": "RPHV calculation, both dates inclusive"
+        }
+      ],
+      "reportingType": "OEM service campaign announcement; not transaction data, retail registrations, wholesales or survey.",
+      "intro": [
+        "Maruti Suzuki announced a nationwide winter maintenance campaign at its authorised workshops, scheduled from 3 December 2026 to 4 January 2027.",
+        "The offer includes a no-charge condition inspection and car wash, subject to terms. Repairs identified during inspection are chargeable, including applicable taxes. A separate pre-trip inspection service is offered for a fee."
+      ],
+      "interpretation": {
+        "heading": "Make preventive maintenance transparent",
+        "points": [
+          "Explain the free inspection scope before opening the repair order.",
+          "Document findings and obtain customer approval before paid work.",
+          "Measure completed inspections and approved repairs separately; do not reward unnecessary replacement."
+        ]
+      },
+      "desks": [
+        {
+          "slug": "sales",
+          "name": "SALES",
+          "number": "01",
+          "headline": "Offer a relevant inspection",
+          "check": "Contact consenting customers planning winter travel; record accepted appointments.",
+          "metric": "Confirmed appointments ÷ eligible customers contacted (%)",
+          "rationale": "Measure response, not call volume."
+        },
+        {
+          "slug": "service",
+          "name": "SERVICE",
+          "number": "02",
+          "headline": "Document inspection findings",
+          "check": "Record each inspection result and obtain approval before chargeable work.",
+          "metric": "Complete inspection sheets ÷ campaign inspections completed (%)",
+          "rationale": "Separate preventive checks from authorised repairs."
+        },
+        {
+          "slug": "spares",
+          "name": "SPARES",
+          "number": "03",
+          "headline": "Prepare against confirmed demand",
+          "check": "Check VIN fitment and reserve parts for approved repairs.",
+          "metric": "Approved repair lines available at job start ÷ approved lines required (%)",
+          "rationale": "Avoid speculative purchases."
+        },
+        {
+          "slug": "used-cars",
+          "name": "USED CARS",
+          "number": "04",
+          "headline": "Check winter readiness before handover",
+          "check": "Review lights, tyres, battery and demisting evidence in handover files.",
+          "metric": "Complete readiness files ÷ used-car handovers reviewed (%)",
+          "rationale": "Make condition transparent."
+        },
+        {
+          "slug": "accounts",
+          "name": "ACCOUNTS",
+          "number": "05",
+          "headline": "Separate free and paid work",
+          "check": "Reconcile campaign checks, approved repairs and invoice charges.",
+          "metric": "Invoices with unauthorised campaign-related charges (count)",
+          "rationale": "Protect customer trust."
+        }
+      ],
+      "huddleTitle": "One inspection. One transparent estimate.",
+      "huddleSummary": "Review one inspection file; record any discrepancy, owner and deadline.",
+      "huddle": [
+        "0–3 min: SALES checks appointment and customer communication.",
+        "3–6 min: SERVICE reviews inspection evidence and estimate.",
+        "6–9 min: SPARES checks fitment and availability.",
+        "9–12 min: USED CARS reviews a sample handover readiness file.",
+        "12–15 min: ACCOUNTS checks consent and billing; assign corrective action."
+      ],
+      "limitations": [
+        "Announced dates and offer scope are not evidence of actual participation, revenue or repair conversion.",
+        "Offer applies only at authorised Maruti Suzuki workshops, subject to terms. No general entitlement at other brands is implied.",
+        "No market volumes or survey findings are claimed. Desk KPIs are RPHV recommendations; zero denominators are N/A."
+      ],
+      "sources": [
+        {
+          "publisher": "Maruti Suzuki India Limited",
+          "title": "Maruti Suzuki brings back winter car care campaign for customers nationwide",
+          "published": "2026-12-03",
+          "period": "2026-12-03 to 2027-01-04 (announced campaign)",
+          "type": "Primary OEM campaign announcement",
+          "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/december/maruti-suzuki-brings-back-winter-car-care-campaign-for-customers-nationwide"
+        }
+      ],
+      "corrections": []
+    },
+    {
       "number": "038",
       "date": "2026-12-04",
       "status": "draft",
