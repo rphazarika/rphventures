@@ -4,6 +4,118 @@
   "version": "web-preview-1",
   "issues": [
     {
+      "number": "040",
+      "date": "2026-12-06",
+      "status": "draft",
+      "category": "MARKET INTELLIGENCE",
+      "featureDesk": "SALES",
+      "title": "Plan for the mix, not just the total.",
+      "summary": "Maruti Suzuki's November domestic passenger-vehicle sales grew, but vans declined. Use segment-level evidence to plan dealership resources.",
+      "sourceNote": "Maruti Suzuki India Limited, 1 December 2026; November 2026 versus November 2025; domestic PV units excluding LCVs, other OEM sales and exports.",
+      "metrics": [
+        {
+          "value": "1,89,123",
+          "label": "Domestic PV sales",
+          "context": "November 2026; versus 1,70,971 in November 2025"
+        },
+        {
+          "value": "+16.94%",
+          "label": "Utility vehicle growth",
+          "context": "84,776 versus 72,498 units; RPHV calculation"
+        },
+        {
+          "value": "-14.59%",
+          "label": "Van growth",
+          "context": "11,274 versus 13,200 units; RPHV calculation"
+        }
+      ],
+      "reportingType": "Manufacturer-reported domestic sales, not customer retail registrations; finality not specified.",
+      "intro": [
+        "Maruti Suzuki reported 189,123 domestic passenger vehicles in November 2026 versus 170,971 in November 2025, an increase of 10.62%.",
+        "Utility vehicles rose from 72,498 to 84,776 units, while vans fell from 13,200 to 11,274. These are company sales, not nationwide registrations."
+      ],
+      "interpretation": {
+        "heading": "Plan resources by actual demand",
+        "points": [
+          "Compare local enquiry and retail conversion by segment before changing allocation.",
+          "Use the actual vehicle parc and scheduled jobs to plan service capacity.",
+          "Avoid committing cash to stock solely because national manufacturer volumes increased."
+        ]
+      },
+      "desks": [
+        {
+          "slug": "sales",
+          "name": "SALES",
+          "number": "01",
+          "headline": "Check segment conversion",
+          "check": "Compare unique qualified enquiries and bookings by segment for November.",
+          "metric": "Unique enquiries converted to bookings ÷ qualified enquiries in the same cohort (%)",
+          "rationale": "Identify local demand."
+        },
+        {
+          "slug": "service",
+          "name": "SERVICE",
+          "number": "02",
+          "headline": "Plan bay capacity",
+          "check": "Compare next week's booked labour hours with available productive hours by skill.",
+          "metric": "Booked labour hours ÷ available productive hours (%)",
+          "rationale": "Identify capacity gaps."
+        },
+        {
+          "slug": "spares",
+          "name": "SPARES",
+          "number": "03",
+          "headline": "Check consumption",
+          "check": "Review proposed replenishment against actual consumption and open reservations.",
+          "metric": "Demand-backed purchase lines ÷ proposed lines (%)",
+          "rationale": "Avoid excess stock."
+        },
+        {
+          "slug": "used-cars",
+          "name": "USED CARS",
+          "number": "04",
+          "headline": "Check resale evidence",
+          "check": "Review comparable local transactions before approving exchange values.",
+          "metric": "Evidence-backed valuations ÷ valuations reviewed (%)",
+          "rationale": "Protect margin."
+        },
+        {
+          "slug": "accounts",
+          "name": "ACCOUNTS",
+          "number": "05",
+          "headline": "Check stock funding",
+          "check": "Reconcile outstanding funded principal for unallocated vehicles aged 60 days or more.",
+          "metric": "Outstanding funded principal on those VINs (₹)",
+          "rationale": "Protect liquidity."
+        }
+      ],
+      "huddleTitle": "One segment. One evidence-based decision.",
+      "huddleSummary": "Select a segment and agree on a stock or capacity action with owner and deadline.",
+      "huddle": [
+        "0–3 min: SALES checks enquiry conversion.",
+        "3–6 min: SERVICE checks booked versus available hours.",
+        "6–9 min: SPARES checks replenishment evidence.",
+        "9–12 min: USED CARS checks comparable resale transactions.",
+        "12–15 min: ACCOUNTS checks funding and assigns action."
+      ],
+      "limitations": [
+        "Company-level domestic PV figures exclude LCVs, other OEM sales and exports. No retail registrations, market share or local demand inferred.",
+        "Manufacturer release does not specify audit or finality status. Growth uses November 2025 units as denominator.",
+        "Desk metrics are editorial recommendations; zero denominators are N/A."
+      ],
+      "sources": [
+        {
+          "publisher": "Maruti Suzuki India Limited",
+          "title": "Maruti Suzuki sales in November 2026",
+          "published": "2026-12-01",
+          "period": "2026-11-01 to 2026-11-30 versus 2025-11-01 to 2025-11-30",
+          "type": "Primary OEM sales release",
+          "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2026/december/Maruti-Suzuki-sales-in-November-2026.pdf"
+        }
+      ],
+      "corrections": []
+    },
+    {
       "number": "039",
       "date": "2026-12-05",
       "status": "draft",
