@@ -4,6 +4,126 @@
   "version": "web-preview-1",
   "issues": [
     {
+      "number": "041",
+      "date": "2026-12-07",
+      "status": "draft",
+      "category": "MARKET INTELLIGENCE",
+      "featureDesk": "ACCOUNTS",
+      "title": "When rates rise, count the cost of every idle rupee.",
+      "summary": "RBI raised the policy repo rate on 4 December. Review customer finance quotations and dealership borrowing exposure before the next stock commitment.",
+      "sourceNote": "Reserve Bank of India, 4 December 2026; MPC meeting 2–4 December 2026; new policy rate effective 4 December.",
+      "metrics": [
+        {
+          "value": "5.50%",
+          "label": "Previous policy repo rate",
+          "context": "Before 4 December 2026"
+        },
+        {
+          "value": "6.00%",
+          "label": "New policy repo rate",
+          "context": "Effective 4 December 2026"
+        },
+        {
+          "value": "+50 bps",
+          "label": "Policy rate change",
+          "context": "0.50 percentage points; not a dealer lending-rate change"
+        }
+      ],
+      "reportingType": "Official monetary policy decision, not a survey, vehicle sales or customer registrations.",
+      "intro": [
+        "The Reserve Bank of India's Monetary Policy Committee raised the policy repo rate from 5.50% to 6.00%, effective 4 December 2026. The change is 50 basis points, or 0.50 percentage points.",
+        "This is the RBI policy rate, not the rate charged to vehicle buyers or dealerships. Actual borrowing costs depend on lender terms, benchmark, spread, reset dates and whether the loan is fixed or floating."
+      ],
+      "interpretation": {
+        "heading": "Measure the cost of capital before committing stock",
+        "points": [
+          "Reconfirm lender quotations for open bookings and communicate any verified changes before customer consent.",
+          "Review inventory financing, slow-moving parts and delayed settlements against actual borrowing terms.",
+          "Illustration only: a constant ₹1 crore outstanding balance repriced upward by 0.50 percentage points for a full year would incur ₹50,000 additional simple interest, excluding fees and repayments. This is not a forecast or automatic pass-through."
+        ]
+      },
+      "desks": [
+        {
+          "slug": "sales",
+          "name": "SALES",
+          "number": "01",
+          "headline": "Revalidate finance quotations",
+          "check": "Check current lender quotations, validity and customer acceptance for all finance-linked live bookings.",
+          "metric": "Bookings with current verified finance quote ÷ finance-linked bookings reviewed (%)",
+          "rationale": "Avoid unexpected EMI changes and booking cancellations."
+        },
+        {
+          "slug": "service",
+          "name": "SERVICE",
+          "number": "02",
+          "headline": "Release completed jobs",
+          "check": "List completed repair orders awaiting invoice, payment or handover for more than 48 hours.",
+          "metric": "Completed ROs awaiting closure for more than 48 hours (count)",
+          "rationale": "Shorten the cash collection cycle without compromising quality."
+        },
+        {
+          "slug": "spares",
+          "name": "SPARES",
+          "number": "03",
+          "headline": "Review slow-moving inventory",
+          "check": "Identify stock with no issue in 90 days; check demand, reservations and return options before replenishment.",
+          "metric": "Cost value of stock with no issue for 90+ days ÷ total stock cost value (%)",
+          "rationale": "Reduce avoidable capital lock-up."
+        },
+        {
+          "slug": "used-cars",
+          "name": "USED CARS",
+          "number": "04",
+          "headline": "Include holding cost in appraisal",
+          "check": "Review acquisition cost, refurbishment, expected days to sale and applicable funding cost before buying.",
+          "metric": "Proposed acquisitions with approved holding-cost estimate ÷ acquisitions reviewed (%)",
+          "rationale": "Protect realistic resale margins."
+        },
+        {
+          "slug": "accounts",
+          "name": "ACCOUNTS",
+          "number": "05",
+          "headline": "Map borrowing resets",
+          "check": "List outstanding principal, actual rate, benchmark, spread and next reset date for each facility.",
+          "metric": "Outstanding floating-rate principal due for reset within 30 days (₹)",
+          "rationale": "Quantify actual repricing exposure rather than assuming an automatic increase."
+        }
+      ],
+      "huddleTitle": "One funding exposure. One action.",
+      "huddleSummary": "Each desk brings one cash or finance exception. Record the value, evidence, responsible person and deadline.",
+      "huddle": [
+        "0–3 min: SALES revalidates one finance-linked booking.",
+        "3–6 min: SERVICE checks one completed but unclosed RO.",
+        "6–9 min: SPARES checks one slow-moving stock line.",
+        "9–12 min: USED CARS reviews one acquisition margin including holding cost.",
+        "12–15 min: ACCOUNTS checks one borrowing reset and assigns actions."
+      ],
+      "limitations": [
+        "The RBI decision applies to the policy rate in India; it does not prescribe customer loan rates or dealer funding rates. Fixed-rate loans may not reprice; floating-rate resets depend on contract terms.",
+        "The ₹50,000 example assumes a constant balance and full 50-basis-point pass-through for one year; it excludes repayments, compounding and fees.",
+        "No manufacturer wholesales, retail registrations, survey or measured dealer profitability figures are claimed. KPIs are RPHV recommendations; zero denominators are N/A."
+      ],
+      "sources": [
+        {
+          "publisher": "Reserve Bank of India",
+          "title": "Monetary Policy Statement, 2026-27: Resolution of the Monetary Policy Committee December 2 to 4, 2026",
+          "published": "2026-12-04",
+          "period": "2026-12-02 to 2026-12-04; decision 2026-12-04",
+          "type": "Primary monetary policy decision",
+          "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+        },
+        {
+          "publisher": "Reserve Bank of India",
+          "title": "Liquidity Adjustment Facility- Change in rates (RBI/2026-27/322)",
+          "published": "2026-12-04",
+          "period": "Effective 2026-12-04",
+          "type": "Primary implementation notification",
+          "url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=13775&Mode=0&fn=6"
+        }
+      ],
+      "corrections": []
+    },
+    {
       "number": "040",
       "date": "2026-12-06",
       "status": "draft",
