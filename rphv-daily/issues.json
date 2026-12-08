@@ -4,6 +4,119 @@
   "version": "web-preview-1",
   "issues": [
     {
+      "number": "042",
+      "date": "2026-12-08",
+      "status": "draft",
+      "category": "MARKET INTELLIGENCE",
+      "featureDesk": "SALES",
+      "title": "November retail rose. December stock needs its own plan.",
+      "summary": "Passenger vehicle registrations grew year on year in November but fell against October. Align December orders with verified local demand and stock ageing, not festive headlines.",
+      "sourceNote": "FADA release dated 7 December 2026; November 2026 registrations collated 4 December 2026; comparisons with October 2026 and November 2025.",
+      "metrics": [
+        {
+          "value": "4,73,673",
+          "label": "Passenger vehicle retail registrations",
+          "context": "November 2026; India, FADA covered RTOs"
+        },
+        {
+          "value": "+10.74% / −6.71%",
+          "label": "PV retail growth YoY / MoM",
+          "context": "Versus Nov 2025 / Oct 2026 respectively"
+        },
+        {
+          "value": "41–43 days",
+          "label": "Estimated PV channel inventory",
+          "context": "FADA commentary; recommended benchmark 21 days"
+        }
+      ],
+      "reportingType": "Registration-based retail snapshot, not manufacturer wholesale; inventory is an association estimate; December outlook is an online member survey, not realised sales.",
+      "intro": [
+        "FADA reported 473,673 passenger vehicle registrations in November 2026, compared with 427,751 in November 2025 and 507,768 in October 2026. The resulting growth rates are +10.74% year on year and −6.71% month on month.",
+        "FADA estimates PV channel inventory at 41–43 days against its own recommended 21-day benchmark. Separately, 40.09% of online member survey respondents expect December growth, 41.85% expect flat sales and 18.06% expect contraction. These are expectations, not registration results."
+      ],
+      "interpretation": {
+        "heading": "Control December stock by model and VIN",
+        "points": [
+          "Separate available, allocated, in-transit and ageing VINs before approving an OEM order.",
+          "Compare daily actual retail with the local delivery plan; do not assume that November growth will carry into December.",
+          "Use a rolling stock-cover measure: unallocated saleable stock divided by average daily retail over the preceding 30 calendar days. Treat zero retail as N/A and investigate the stock separately; this local formula is not FADA's methodology."
+        ]
+      },
+      "desks": [
+        {
+          "slug": "sales",
+          "name": "SALES",
+          "number": "01",
+          "headline": "Validate the December pipeline",
+          "check": "Check each live booking for customer intent, allocated VIN and expected delivery date; separate January deferrals.",
+          "metric": "Verified December-ready bookings ÷ December bookings reviewed (%)",
+          "rationale": "Avoid placing orders against stale or deferred demand."
+        },
+        {
+          "slug": "service",
+          "name": "SERVICE",
+          "number": "02",
+          "headline": "Protect ageing vehicle condition",
+          "check": "Inspect ageing stock against OEM storage-maintenance requirements and close PDI exceptions.",
+          "metric": "Ageing VINs with overdue storage-maintenance checks (count)",
+          "rationale": "Prevent avoidable deterioration and delivery delays."
+        },
+        {
+          "slug": "spares",
+          "name": "SPARES",
+          "number": "03",
+          "headline": "Reserve accessories by VIN",
+          "check": "Match promised accessories to confirmed deliveries; release reservations from cancelled bookings.",
+          "metric": "Accessory reservations linked to valid bookings ÷ reservations reviewed (%)",
+          "rationale": "Avoid tying up parts for inactive orders."
+        },
+        {
+          "slug": "used-cars",
+          "name": "USED CARS",
+          "number": "04",
+          "headline": "Recheck deferred exchanges",
+          "check": "Confirm valuation expiry, condition and finance settlement before reconfirming delayed exchanges.",
+          "metric": "Revalidated deferred exchange files ÷ deferred exchange files reviewed (%)",
+          "rationale": "Avoid accepting a stale valuation."
+        },
+        {
+          "slug": "accounts",
+          "name": "ACCOUNTS",
+          "number": "05",
+          "headline": "Review ageing inventory exposure",
+          "check": "Reconcile funded principal and accrued carrying cost by unallocated VIN aged 60+ days.",
+          "metric": "Outstanding funded principal on unallocated VINs aged 60+ days (₹)",
+          "rationale": "Make cash exposure visible before approving fresh stock."
+        }
+      ],
+      "huddleTitle": "One ageing VIN. One stock decision.",
+      "huddleSummary": "Select one unallocated vehicle aged 60+ days. Decide retain, transfer or pursue a genuine customer offer; record owner, deadline and evidence.",
+      "huddle": [
+        "0–3 min: SALES checks live demand and allocation.",
+        "3–6 min: SERVICE checks storage maintenance and PDI status.",
+        "6–9 min: SPARES checks accessory reservations and availability.",
+        "9–12 min: USED CARS checks any potential exchange and valuation validity.",
+        "12–15 min: ACCOUNTS verifies carrying cost and records the approved action."
+      ],
+      "limitations": [
+        "FADA compiled registration data as of 4 December from 1,469 of 1,470 RTOs. November Telangana three-wheeler, commercial vehicle and tractor data are unavailable; this edition uses PV only. Finality is not stated; treat as a revisable snapshot.",
+        "YoY denominator is November 2025 PV registrations; MoM denominator is October 2026 PV registrations. The differing festival timing limits interpretation of a single month.",
+        "The inventory estimate methodology and online member survey sample size/field dates are not disclosed in the release. The 21-day benchmark is FADA's recommendation, not a statutory requirement. Survey shares refer to respondents, not all dealers.",
+        "RPHV metrics are operational recommendations, not published industry benchmarks; zero denominators are N/A. No local demand or profit is inferred."
+      ],
+      "sources": [
+        {
+          "publisher": "Federation of Automobile Dealers Associations (FADA)",
+          "title": "FADA Releases Nov’26 Vehicle Retail Data",
+          "published": "2026-12-07",
+          "period": "2026-11-01 to 2026-11-30; compared with October 2026 and November 2025; snapshot 2026-12-04; survey outlook December 2026",
+          "type": "Primary association registration report; separate inventory estimate and member survey",
+          "url": "https://fada.in/images/press-release/16b1629a8e2526FADA%20Releases%20November%202026%20Vehicle%20Retail%20Data.pdf"
+        }
+      ],
+      "corrections": []
+    },
+    {
       "number": "041",
       "date": "2026-12-07",
       "status": "draft",
