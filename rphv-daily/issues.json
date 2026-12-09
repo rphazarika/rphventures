@@ -4,6 +4,118 @@
   "version": "web-preview-1",
   "issues": [
     {
+      "number": "043",
+      "date": "2026-12-09",
+      "status": "draft",
+      "category": "TECHNOLOGY & PROCESS",
+      "featureDesk": "SERVICE",
+      "title": "Downloads are not outcomes. Close the digital request loop.",
+      "summary": "Maruti Suzuki reports more than 60 lakh app downloads. The dealership opportunity is to turn digital requests into confirmed, fulfilled and reconciled customer commitments.",
+      "sourceNote": "Maruti Suzuki India Limited, 8 December 2026; cumulative downloads since beta release in May 2025, reported as of the announcement; exact counting cutoff not disclosed.",
+      "metrics": [
+        {
+          "value": ">60 lakh",
+          "label": "Cumulative app downloads",
+          "context": "OEM-reported; not unique or active users"
+        },
+        {
+          "value": "May 2025",
+          "label": "Beta release",
+          "context": "Start of reported download period; exact day unspecified"
+        },
+        {
+          "value": "iOS / Android",
+          "label": "Mobile platforms",
+          "context": "Availability reported in India; some partner services have geographic restrictions"
+        }
+      ],
+      "reportingType": "Manufacturer-reported cumulative digital adoption milestone and product feature announcement; not a survey, wholesale volume, retail registration or fulfilled transaction count.",
+      "intro": [
+        "On 8 December 2026, Maruti Suzuki India Limited reported that its customer app had exceeded six million downloads since the May 2025 beta launch. Six million equals 60 lakh.",
+        "The app supports new and pre-owned vehicle enquiries and bookings, test-drive scheduling, accessory purchases and service appointments. The company also describes a generative AI assistant for product exploration and service booking. A journey planner is planned, not confirmed live."
+      ],
+      "interpretation": {
+        "heading": "Track fulfilment, not clicks",
+        "points": [
+          "Give every digital request a unique reference, a named owner, a promised response time and a recorded outcome.",
+          "Reconcile app and telephone requests with dealership records daily; merge confirmed duplicates without losing the interaction history.",
+          "Measure completion against the same due-request cohort. Provide a human escalation route and use only authorised customer data."
+        ]
+      },
+      "desks": [
+        {
+          "slug": "sales",
+          "name": "SALES",
+          "number": "01",
+          "headline": "Acknowledge digital enquiries",
+          "check": "Match new online enquiries to the CRM, assign an owner and record the first human response.",
+          "metric": "Unique digital enquiries answered within 30 minutes of business-hours receipt ÷ such enquiries whose response window has elapsed (%)",
+          "rationale": "A digital enquiry is valuable only if someone responds."
+        },
+        {
+          "slug": "service",
+          "name": "SERVICE",
+          "number": "02",
+          "headline": "Confirm appointment fulfilment",
+          "check": "Match online appointments due today to workshop arrivals and repair orders; record no-shows and rescheduling.",
+          "metric": "Unique digital appointments due today resulting in a linked RO today ÷ all unique digital appointments due today, excluding prior cancellations (%)",
+          "rationale": "An appointment is not a completed service."
+        },
+        {
+          "slug": "spares",
+          "name": "SPARES",
+          "number": "03",
+          "headline": "Verify accessory promises",
+          "check": "Check fitment, availability and promised dispatch or fitment date for digital accessory orders.",
+          "metric": "Open digital accessory order lines past their promised fulfilment date (count)",
+          "rationale": "Avoid accepting orders the stockroom cannot fulfil."
+        },
+        {
+          "slug": "used-cars",
+          "name": "USED CARS",
+          "number": "04",
+          "headline": "Keep online listings accurate",
+          "check": "Match online listings to physical stock, availability and approved asking prices; remove sold units promptly.",
+          "metric": "Listings with correct availability and price ÷ listings reviewed (%)",
+          "rationale": "Stale listings waste customer and staff time."
+        },
+        {
+          "slug": "accounts",
+          "name": "ACCOUNTS",
+          "number": "05",
+          "headline": "Reconcile digital receipts",
+          "check": "Match applicable dealer-collected online receipts to payment references, customer ledger entries and settlement records.",
+          "metric": "Digital receipt value due for settlement but unreconciled for over 24 hours (₹)",
+          "rationale": "A payment notification alone does not establish settlement."
+        }
+      ],
+      "huddleTitle": "One digital request. One accountable outcome.",
+      "huddleSummary": "Sample one recent digital request per desk. Record reference, owner, promised time, actual status, evidence and corrective deadline; do not expose customer personal data.",
+      "huddle": [
+        "0–3 min: SALES traces one enquiry to its first response.",
+        "3–6 min: SERVICE matches one due appointment to the RO or exception.",
+        "6–9 min: SPARES checks one accessory order against stock and promise.",
+        "9–12 min: USED CARS checks one listing against physical availability and price.",
+        "12–15 min: ACCOUNTS reconciles one applicable receipt; the team assigns owners and deadlines."
+      ],
+      "limitations": [
+        "Downloads are cumulative OEM-reported counts, not unique users, active users, completed bookings, transactions or vehicle sales. Exact measurement cutoff, counting methodology, geographic breakdown and independent verification are not disclosed.",
+        "Partner-service availability varies by geography. The planned journey planner is not represented as a live feature. No dealership-level conversion, revenue or satisfaction outcome is claimed.",
+        "The 30-minute response window and 24-hour reconciliation window are proposed internal RPHV controls, not OEM benchmarks. Use matched cohorts, consistent time windows and N/A for zero denominators."
+      ],
+      "sources": [
+        {
+          "publisher": "Maruti Suzuki India Limited",
+          "title": "Over 6 million downloads: Maruti Suzuki’s AI-powered app brings convenience to customers’ fingertips",
+          "published": "2026-12-08",
+          "period": "May 2025 beta release through milestone reported 2026-12-08; exact counting cutoff unspecified",
+          "type": "Primary OEM announcement; cumulative app download milestone and stated features",
+          "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2026/december/maruti-suzuki-AI-powered-app-brings-convenience-to-customers-fingertips.pdf"
+        }
+      ],
+      "corrections": []
+    },
+    {
       "number": "042",
       "date": "2026-12-08",
       "status": "draft",
