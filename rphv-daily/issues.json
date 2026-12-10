@@ -4,6 +4,119 @@
   "version": "web-preview-1",
   "issues": [
     {
+      "number": "044",
+      "date": "2026-12-10",
+      "status": "draft",
+      "category": "MARKET INTELLIGENCE",
+      "featureDesk": "SALES",
+      "title": "Quote the entire cost, not just the starting price.",
+      "summary": "Mahindra's revised electric SUV line-up and January pricing highlight the need for dealerships to explain battery financing, exclusions and total customer obligations clearly.",
+      "sourceNote": "Mahindra, published 7 December 2026; product and pricing announcement with revised prices effective 1 January 2027. No historical sales reporting period.",
+      "metrics": [
+        {
+          "value": "₹19.85–27.45 lakh",
+          "label": "BE 6 SPORTEQ",
+          "context": "Announced ex-showroom price range from 1 Jan 2027"
+        },
+        {
+          "value": "₹22.35–30.85 lakh",
+          "label": "XEV 9S",
+          "context": "Announced ex-showroom price range for 7-seat options from 1 Jan 2027"
+        },
+        {
+          "value": "1 Jan 2027",
+          "label": "Revised price effective date",
+          "context": "Future announced prices; charger and installation excluded"
+        }
+      ],
+      "reportingType": "Primary OEM product and prospective price announcement; neither wholesale or retail registration data nor survey or completed transactions.",
+      "intro": [
+        "On 7 December 2026 Mahindra announced additional battery configurations for the BE 6 SPORTEQ and XEV 9S, together with revised ex-showroom prices effective 1 January 2027. Its table lists the BE 6 SPORTEQ at ₹19.85–27.45 lakh and the XEV 9S seven-seat range at ₹22.35–30.85 lakh, excluding the wall charger and installation.",
+        "The release describes Battery-as-a-Service (BaaS) as dual financing, not pay-per-use. Battery instalments depend on battery size, down payment and tenure, and the lender determines approval. The quoted BaaS price excludes the charger, taxes and levies specified in the release, insurance and TCS."
+      ],
+      "interpretation": {
+        "heading": "Make the entire customer commitment visible",
+        "points": [
+          "Issue version-controlled quotations showing exact model, variant, battery, validity, price protection if applicable and delivery assumptions.",
+          "Compare purchase and dual-loan options on the same basis: upfront payment, both loan schedules, fees, applicable taxes, charger and installation. Keep usage costs separate from financing.",
+          "Explain customer consent and exclusions before booking; never imply that a lower advertised entry price is the total payable amount."
+        ]
+      },
+      "desks": [
+        {
+          "slug": "sales",
+          "name": "SALES",
+          "number": "01",
+          "headline": "Revalidate January quotations",
+          "check": "Review live bookings likely to cross the price change. Record variant, battery, applicable price circular and written customer acknowledgement.",
+          "metric": "Bookings with verified revised quotation and acknowledgement ÷ affected bookings reviewed (%)",
+          "rationale": "Prevent surprise price changes and avoidable cancellations."
+        },
+        {
+          "slug": "service",
+          "name": "SERVICE",
+          "number": "02",
+          "headline": "Confirm EV handover readiness",
+          "check": "For scheduled EV handovers, verify OEM PDI checklist completion and whether charger installation coordination is recorded where applicable.",
+          "metric": "EV handovers with PDI and applicable charger coordination documented ÷ EV handovers reviewed (%)",
+          "rationale": "Delivery readiness includes more than vehicle availability."
+        },
+        {
+          "slug": "spares",
+          "name": "SPARES",
+          "number": "03",
+          "headline": "Verify variant-specific fitment",
+          "check": "Match proposed EV parts and accessories to VIN or confirmed variant and the current catalogue before ordering.",
+          "metric": "Fitment-verified EV order lines ÷ EV order lines reviewed (%)",
+          "rationale": "New configurations can create incorrect ordering risks."
+        },
+        {
+          "slug": "used-cars",
+          "name": "USED CARS",
+          "number": "04",
+          "headline": "Check battery ownership and liabilities",
+          "check": "For used EV appraisals, verify battery ownership, any outstanding finance and battery health evidence before approving valuation.",
+          "metric": "Used EV appraisal files passing all three checks ÷ used EV appraisals reviewed (%)",
+          "rationale": "An outstanding battery loan may affect transaction closure."
+        },
+        {
+          "slug": "accounts",
+          "name": "ACCOUNTS",
+          "number": "05",
+          "headline": "Reconcile both finance legs",
+          "check": "For applicable dual-loan deliveries, match vehicle and battery finance sanctions, due disbursements and actual receipts; investigate differences.",
+          "metric": "Due but unreconciled dual-loan disbursement value (₹)",
+          "rationale": "A sanction is not a receipt."
+        }
+      ],
+      "huddleTitle": "One EV quotation. No hidden assumptions.",
+      "huddleSummary": "Review a live or anonymised sample EV quotation and its linked records. Record every discrepancy, owner, corrective deadline and next customer update.",
+      "huddle": [
+        "0–3 min: SALES checks variant, validity, price and acknowledgement.",
+        "3–6 min: SERVICE checks PDI and charger coordination.",
+        "6–9 min: SPARES verifies fitment and availability of an accessory.",
+        "9–12 min: USED CARS verifies battery ownership, loan status and health evidence on a sample appraisal.",
+        "12–15 min: ACCOUNTS reconciles both applicable finance legs and assigns corrective actions."
+      ],
+      "limitations": [
+        "The announcement is prospective pricing for Mahindra's specified Indian models, not realised transaction prices, nationwide demand or an industry-wide price increase. No sales volume or survey denominator applies.",
+        "XEV 9S range cited is the seven-seat table; six-seat captain-seat options carry an additional charge on specified variants. Wall charger and installation are excluded from the announced prices.",
+        "The BaaS finance illustration in the source is conditional; no per-kilometre or EMI claim is reproduced. Exact customer obligations depend on lender terms and applicable charges. No inference about dealer profitability or EV resale values.",
+        "All KPIs are proposed RPHV internal controls, not OEM benchmarks. Use consistent review cohorts; zero denominator means N/A."
+      ],
+      "sources": [
+        {
+          "publisher": "Mahindra",
+          "title": "Mahindra expands BE 6 SPORTEQ and XEV 9S portfolio with new battery options across variants",
+          "published": "2026-12-07",
+          "period": "Product announcement 2026-12-07; revised price schedule effective 2027-01-01; no historical reporting period",
+          "type": "Primary OEM product, price and finance terms announcement",
+          "url": "https://www.mahindra.com/news-room/press-release/en/mahindra-expands-be-6-sporteq-and-xev-9s-portfolio-with-new-battery-options-across-variants"
+        }
+      ],
+      "corrections": []
+    },
+    {
       "number": "043",
       "date": "2026-12-09",
       "status": "draft",
