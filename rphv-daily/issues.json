@@ -4,6 +4,119 @@
   "version": "web-preview-1",
   "issues": [
     {
+      "number": "045",
+      "date": "2026-12-11",
+      "status": "draft",
+      "category": "PROCESS MANAGEMENT",
+      "featureDesk": "SERVICE",
+      "title": "A tick mark is not proof. Verify before release.",
+      "summary": "Maruti Suzuki's automated driving-test initiative in Rajasthan offers a reminder: define the acceptance criteria, capture evidence and hold exceptions before releasing a vehicle or closing a transaction.",
+      "sourceNote": "Maruti Suzuki India Limited, 7 December 2026; Rajasthan commissioning announcement, not a historical statistical reporting period. Facility totals withheld pending clarification.",
+      "metrics": [
+        {
+          "value": "Rajasthan",
+          "label": "Programme geography",
+          "context": "OEM CSR announcement, 7 Dec 2026"
+        },
+        {
+          "value": "2W / LMV",
+          "label": "Licence applicant categories",
+          "context": "Two-wheelers and light motor vehicles"
+        },
+        {
+          "value": "Evidence-led",
+          "label": "Evaluation method",
+          "context": "Video analytics and automatically generated test results"
+        }
+      ],
+      "reportingType": "OEM-reported CSR infrastructure commissioning announcement; neither wholesale volumes, retail registrations, survey findings nor measured road-safety outcomes.",
+      "intro": [
+        "In a press release dated 7 December 2026, Maruti Suzuki announced the commissioning of automated driving-test facilities in Rajasthan under its road-safety CSR programme. The facilities assess two-wheeler and light motor vehicle licence applicants using video analytics and automatically generated results.",
+        "The initiative illustrates how a defined test can produce an auditable result. It does not establish that automated testing has reduced accidents or improved dealership performance."
+      ],
+      "interpretation": {
+        "heading": "Make every release decision evidence-led",
+        "points": [
+          "Define acceptance criteria using the applicable OEM procedure or approved internal control. Record the actual result, not merely a tick.",
+          "Separate the person performing safety-critical work from the person authorising release where practicable. Keep unresolved safety defects on hold; never override a failed check to meet a delivery target.",
+          "Use a VIN-linked exception register with supporting evidence, responsible person, deadline and verified closure. Technology should support judgment, not replace required qualified inspection."
+        ]
+      },
+      "desks": [
+        {
+          "slug": "sales",
+          "name": "SALES",
+          "number": "01",
+          "headline": "Verify safe test-drive release",
+          "check": "Before each test drive, verify applicable licence eligibility, vehicle readiness and required authorisation using the dealer's approved procedure.",
+          "metric": "Test drives with all required checks documented ÷ test drives reviewed (%)",
+          "rationale": "A test drive should not proceed on assumption."
+        },
+        {
+          "slug": "service",
+          "name": "SERVICE",
+          "number": "02",
+          "headline": "Prove repair completion",
+          "check": "Sample closed safety-related repair orders; compare final inspection results with OEM acceptance criteria and documented release approval.",
+          "metric": "Sampled safety-related closed ROs with passing final inspection evidence ÷ sampled safety-related closed ROs (%)",
+          "rationale": "A signed job card alone does not demonstrate a defect was resolved."
+        },
+        {
+          "slug": "spares",
+          "name": "SPARES",
+          "number": "03",
+          "headline": "Verify safety-critical parts",
+          "check": "Match safety-critical issues to VIN, current catalogue, part number and traceability record where applicable.",
+          "metric": "Safety-critical issue lines with required verification ÷ safety-critical issue lines reviewed (%)",
+          "rationale": "Wrong or untraceable components create avoidable risk."
+        },
+        {
+          "slug": "used-cars",
+          "name": "USED CARS",
+          "number": "04",
+          "headline": "Hold unsafe vehicles",
+          "check": "Review handover files for recorded safety inspection and closure of any release-blocking defects.",
+          "metric": "Used-car handovers with passing safety inspection and no open release blockers ÷ handovers reviewed (%)",
+          "rationale": "Cosmetic readiness is not roadworthiness."
+        },
+        {
+          "slug": "accounts",
+          "name": "ACCOUNTS",
+          "number": "05",
+          "headline": "Reconcile safety rework costs",
+          "check": "Trace completed safety-related repeat repairs to the original RO, authorised cost allocation and applicable warranty or internal claim.",
+          "metric": "Completed safety-related rework ROs with unresolved cost allocation (count)",
+          "rationale": "Rework must remain visible even when the customer is not billed."
+        }
+      ],
+      "huddleTitle": "One exception. One evidence-based release decision.",
+      "huddleSummary": "Each desk brings one anonymised record. Record pass, hold or escalate, the missing evidence, responsible person and deadline. Do not perform live hazardous tests during the huddle.",
+      "huddle": [
+        "0–3 min: SALES reviews one test-drive release record.",
+        "3–6 min: SERVICE compares one final inspection with the OEM procedure.",
+        "6–9 min: SPARES verifies one safety-critical part issue.",
+        "9–12 min: USED CARS checks one handover for open safety blockers.",
+        "12–15 min: ACCOUNTS traces one rework cost; record owners and deadlines for all exceptions."
+      ],
+      "limitations": [
+        "The source is an OEM programme announcement dated 7 December 2026, not a transaction dataset. No reporting-period denominator or final statistical series applies.",
+        "The release announces 25 tracks but names 24 localities; tracks and localities are not necessarily one-to-one. Its national total also carries an FY 2025–26 reference despite the December 2026 announcement. Exact facility counts and national cutoff are withheld from the headline and factual narrative pending clarification.",
+        "No independent operational site verification, pass-rate dataset or accident outcome series was obtained. No causal safety improvement is claimed.",
+        "The five checks and KPIs are original RPHV recommendations, not government or OEM benchmarks. Use matching cohorts and mark zero denominators N/A."
+      ],
+      "sources": [
+        {
+          "publisher": "Maruti Suzuki India Limited",
+          "title": "Maruti Suzuki inaugurates 25 Automated Driving Test Tracks across Rajasthan, under its CSR road safety programme",
+          "published": "2026-12-07",
+          "period": "Commissioning announcement dated 2026-12-07; no historical reporting period claimed",
+          "type": "Primary OEM CSR press release, pages 1–2",
+          "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2026/december/Maruti-Suzuki-inaugurates-25-Automated-Driving-Test-Tracks-RJ.pdf"
+        }
+      ],
+      "corrections": []
+    },
+    {
       "number": "044",
       "date": "2026-12-10",
       "status": "draft",
