@@ -4,6 +4,127 @@
   "version": "web-preview-1",
   "issues": [
     {
+      "number": "046",
+      "date": "2026-12-12",
+      "status": "draft",
+      "category": "PROCESS MANAGEMENT",
+      "featureDesk": "SERVICE",
+      "title": "Local road conditions deserve better customer feedback.",
+      "summary": "Hyundai Motor Group's new research centre in Telangana is planned around local operating conditions. Dealerships can learn from this approach by documenting how and where customers use their vehicles, rather than treating every complaint as identical.",
+      "sourceNote": "Hyundai Motor Group, 9 December 2026; groundbreaking announcement for Zaheerabad, Telangana. Facility specifications and end-2028 opening target are plans, not completed capacity.",
+      "metrics": [
+        {
+          "value": "678 acres",
+          "label": "Planned proving ground",
+          "context": "Zaheerabad, Telangana"
+        },
+        {
+          "value": "14",
+          "label": "Planned test tracks",
+          "context": "Including regional road conditions"
+        },
+        {
+          "value": "End 2028",
+          "label": "Target to begin operations",
+          "context": "OEM target, not a guaranteed date"
+        }
+      ],
+      "reportingType": "Primary OEM infrastructure announcement; planned specifications and target date, not wholesales, retail registrations, survey results or realised performance.",
+      "intro": [
+        "On 9 December 2026, Hyundai Motor Group announced the groundbreaking of its research and development centre at Zaheerabad, Telangana. Plans include a 678-acre proving ground, 14 test tracks and a pilot centre. Testing is intended to reflect conditions such as rough roads, potholes and monsoon weather.",
+        "The group plans to use AI-assisted analysis of test data. It targets the end of 2028 for operations to begin. The announcement does not mean the facility is already operational."
+      ],
+      "interpretation": {
+        "heading": "Capture the conditions, not just the complaint",
+        "points": [
+          "When a customer reports a problem, record the circumstances in which it occurs: road surface, weather, load and frequency, where relevant. Distinguish customer observations from technician findings.",
+          "Review recurring symptoms by model and operating condition; escalate documented patterns through authorised OEM channels rather than assuming a manufacturing defect.",
+          "Use the evidence to improve product advice, diagnostic appointments and parts planning. Do not promise a technical fix before diagnosis."
+        ]
+      },
+      "desks": [
+        {
+          "slug": "sales",
+          "name": "SALES",
+          "number": "01",
+          "headline": "Understand actual usage",
+          "check": "Sample quotations and confirm the intended route, load and usage needs were discussed before recommending a variant.",
+          "metric": "Quotations with usage needs recorded ÷ quotations reviewed (%)",
+          "rationale": "A recommendation should fit the customer's actual use."
+        },
+        {
+          "slug": "service",
+          "name": "SERVICE",
+          "number": "02",
+          "headline": "Capture symptom conditions",
+          "check": "Review intermittent-complaint ROs for a clear symptom, circumstances, frequency and documented diagnostic plan.",
+          "metric": "Intermittent-complaint ROs with all four fields ÷ intermittent-complaint ROs reviewed (%)",
+          "rationale": "A reproducible complaint reduces avoidable diagnostic guesswork."
+        },
+        {
+          "slug": "spares",
+          "name": "SPARES",
+          "number": "03",
+          "headline": "Check repeated part demand",
+          "check": "Review repeat part issues against VIN, recorded diagnosis and prior repairs before changing replenishment levels.",
+          "metric": "Repeat issue lines linked to documented diagnoses ÷ repeat issue lines reviewed (%)",
+          "rationale": "Repeat demand alone does not prove a defective part."
+        },
+        {
+          "slug": "used-cars",
+          "name": "USED CARS",
+          "number": "04",
+          "headline": "Record usage history",
+          "check": "Check appraisal files for stated usage history, available maintenance records and inspection findings; mark unknowns explicitly.",
+          "metric": "Appraisals documenting all three fields or explicit unknowns ÷ appraisals reviewed (%)",
+          "rationale": "Condition and service history matter more than assumptions about mileage alone."
+        },
+        {
+          "slug": "accounts",
+          "name": "ACCOUNTS",
+          "number": "05",
+          "headline": "Trace diagnostic rework costs",
+          "check": "Link repeat diagnostic jobs to the original RO and record internal, warranty or customer-approved cost allocation.",
+          "metric": "Completed repeat diagnostic ROs with unresolved cost allocation (count)",
+          "rationale": "Untracked repeat work obscures the cost of unresolved complaints."
+        }
+      ],
+      "huddleTitle": "One recurring complaint. One better question.",
+      "huddleSummary": "Bring anonymised examples; identify missing operating-condition evidence and assign owners and deadlines. Use approved procedures; no unsafe road testing during the huddle.",
+      "huddle": [
+        "0–3 min: SALES checks one vehicle recommendation against actual usage.",
+        "3–6 min: SERVICE reviews one intermittent symptom and its operating conditions.",
+        "6–9 min: SPARES traces one repeat part issue to its diagnosis.",
+        "9–12 min: USED CARS reviews usage and maintenance history on one appraisal.",
+        "12–15 min: ACCOUNTS traces one repeat diagnostic cost; assign corrective actions."
+      ],
+      "limitations": [
+        "The source reports a groundbreaking event on 9 December 2026. There is no historical statistical reporting period or comparison denominator.",
+        "678 acres refers to the planned proving ground, not a measured completed facility; 14 tracks are planned. End-2028 is a target. No independently verified construction or operational progress is claimed.",
+        "No causal improvement in vehicle reliability, dealer productivity, customer satisfaction or profitability is claimed. No wholesale or registration figures are used.",
+        "All desk checks and KPIs are original RPHV recommendations, not Hyundai benchmarks. Use consistent cohorts and record zero denominators as N/A."
+      ],
+      "sources": [
+        {
+          "publisher": "Hyundai Motor Group",
+          "title": "Hyundai Motor Group Breaks Ground on New R&D Center in India to Advance Global Development Capabilities",
+          "published": "2026-12-09",
+          "period": "Groundbreaking announcement on 2026-12-09; planned facilities and end-2028 target",
+          "type": "Primary OEM corporate newsroom announcement",
+          "url": "https://www.hyundaimotorgroup.com/en/news/hyundai-motor-group-breaks-ground-on-new-rd-center-in-india-to-advance-global-development-capabilities"
+        },
+        {
+          "publisher": "Hyundai Motor Company",
+          "title": "Hyundai Motor Group Breaks Ground on New R&D Center in India to Advance Global Development Capabilities",
+          "published": "2026-12-09",
+          "period": "Same groundbreaking announcement on 2026-12-09",
+          "type": "Official worldwide newsroom copy of same announcement; not independent verification",
+          "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001317"
+        }
+      ],
+      "corrections": []
+    },
+    {
       "number": "045",
       "date": "2026-12-11",
       "status": "draft",
