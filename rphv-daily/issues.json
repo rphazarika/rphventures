@@ -4,6 +4,119 @@
   "version": "web-preview-1",
   "issues": [
     {
+      "number": "047",
+      "date": "2026-12-13",
+      "status": "draft",
+      "category": "TECHNOLOGY & PROCESS",
+      "featureDesk": "SERVICE",
+      "title": "Know the software version before promising a fix.",
+      "summary": "A new Volvo EX90 software release illustrates why dealerships should distinguish release dates, installation eligibility and actual vehicle configuration. A published update is not proof of installation.",
+      "sourceNote": "Volvo Cars India support, EX90 2027 software release notes: entry dated 11 December 2026; prior entry dated 2 November 2026. Separate webpage publication date not established.",
+      "metrics": [
+        {
+          "value": "3.3.10",
+          "label": "Software release identifier",
+          "context": "Release dated 11 Dec 2026"
+        },
+        {
+          "value": "~3 weeks",
+          "label": "Expected OTA availability lag",
+          "context": "OEM guidance, not a guaranteed VIN-level date"
+        },
+        {
+          "value": "3.2.12",
+          "label": "Earlier workshop-only release",
+          "context": "Release dated 2 Nov 2026"
+        }
+      ],
+      "reportingType": "Primary OEM technical release notes; version identifiers and prospective availability guidance, not transaction statistics or recall data.",
+      "intro": [
+        "Volvo Cars' India support page for the EX90 2027 lists software version 3.3.10 with a release date of 11 December 2026. It describes an improvement to seat-position behaviour associated with driver profiles and broader stability changes. Over-the-air availability is expected roughly three weeks after release.",
+        "The same page identifies version 3.2.12, dated 2 November 2026, as available only through workshops, not remotely. Features can vary by market and vehicle specification. Neither entry establishes installation on any particular vehicle."
+      ],
+      "interpretation": {
+        "heading": "Manage the configuration, not just the complaint",
+        "points": [
+          "Maintain a VIN-linked record of installed software, applicable OEM instructions, authorised update channel and verification result.",
+          "Do not promise a feature or repair simply because a new release exists. Check eligibility, prerequisites and actual availability using authorised tools.",
+          "Distinguish ordinary updates from recalls and safety actions; follow the relevant OEM process and record the outcome."
+        ]
+      },
+      "desks": [
+        {
+          "slug": "sales",
+          "name": "SALES",
+          "number": "01",
+          "headline": "Demonstrate available features",
+          "check": "Sample connected-vehicle handovers; verify advertised digital functions against the actual variant and installed software.",
+          "metric": "Handovers with feature verification recorded ÷ connected-vehicle handovers reviewed (%)",
+          "rationale": "Avoid promises based on features not yet available."
+        },
+        {
+          "slug": "service",
+          "name": "SERVICE",
+          "number": "02",
+          "headline": "Record the software baseline",
+          "check": "Review software-related ROs for VIN, initial version, applicable OEM instruction and documented final result.",
+          "metric": "Closed software-related ROs with all four fields ÷ closed software-related ROs reviewed (%)",
+          "rationale": "Version evidence supports repeatable diagnosis and follow-up."
+        },
+        {
+          "slug": "spares",
+          "name": "SPARES",
+          "number": "03",
+          "headline": "Verify electronic part compatibility",
+          "check": "Before ordering electronic modules, check VIN, OEM catalogue reference and any required programming prerequisites.",
+          "metric": "Module order lines with all applicable checks recorded ÷ module order lines reviewed (%)",
+          "rationale": "Correct hardware may still need authorised configuration."
+        },
+        {
+          "slug": "used-cars",
+          "name": "USED CARS",
+          "number": "04",
+          "headline": "Secure the ownership transition",
+          "check": "Review connected-vehicle handovers for authorised removal of former-owner access and documented new-owner setup or exceptions.",
+          "metric": "Connected used-car handovers with access transfer verified ÷ connected used-car handovers reviewed (%)",
+          "rationale": "Protect customer privacy and prevent unresolved access issues."
+        },
+        {
+          "slug": "accounts",
+          "name": "ACCOUNTS",
+          "number": "05",
+          "headline": "Reconcile software labour",
+          "check": "Match completed update jobs with warranty, service-plan, internal or customer-approved billing evidence.",
+          "metric": "Closed software-update ROs with unresolved billing allocation (count)",
+          "rationale": "Avoid lost recoveries and unsupported charges."
+        }
+      ],
+      "huddleTitle": "One VIN. One verified configuration.",
+      "huddleSummary": "Use anonymised records. Review an actual connected-vehicle case, record its installed version, eligibility, action owner and deadline. Do not initiate live programming during the exercise.",
+      "huddle": [
+        "0–3 min: SALES verifies one promised digital feature.",
+        "3–6 min: SERVICE checks one version baseline and OEM instruction.",
+        "6–9 min: SPARES verifies one module order and programming requirement.",
+        "9–12 min: USED CARS checks one prior-owner access transfer.",
+        "12–15 min: ACCOUNTS checks one billing allocation; assign owners and deadlines."
+      ],
+      "limitations": [
+        "The source is a live India-market support page for EX90 2027; its general Updated label (03/09/2026) differs from the newer dated entries. The individual software release dates are explicit, but separate publication dates for the entries are not independently established.",
+        "The approximate three-week OTA window is prospective guidance, not evidence of availability or installation for a particular VIN. Workshop-only refers specifically to 3.2.12. Eligibility and features vary by market and specification.",
+        "No wholesale, retail-registration, survey, recall incidence or measured reliability improvement figures are claimed. Version identifiers are not quantities.",
+        "All desk checks and KPIs are RPHV recommendations, not OEM benchmarks. Use consistent cohorts; zero denominator means N/A."
+      ],
+      "sources": [
+        {
+          "publisher": "Volvo Cars",
+          "title": "EX90 2027 – Software updates (India support)",
+          "published": "2026-12-11",
+          "period": "Release 3.3.10 dated 2026-12-11; comparison release 3.2.12 dated 2026-11-02; separate publication date unavailable",
+          "type": "Primary OEM technical support release notes; published field records explicit entry release date, not independently confirmed posting date",
+          "url": "https://www.volvocars.com/in/support/car/ex90/software-release-notes/"
+        }
+      ],
+      "corrections": []
+    },
+    {
       "number": "046",
       "date": "2026-12-12",
       "status": "draft",
