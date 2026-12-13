@@ -1,0 +1,15 @@
+[
+  {
+    "date": "2026-12-13",
+    "category": "Spare Parts",
+    "title": "One part, three bins. Is there really a shortage?",
+    "summary": "Before posting an adjustment, check whether a missing part is sitting on another shelf.",
+    "paragraphs": [
+      "Suppose the system shows 12 filters in bin A04. The counter finds seven. Before anyone records a shortage of five, ask where the last delivery went.",
+      "In this example, three filters are in an overflow rack and two are in a returns tray. The physical count is 12. The next question is whether the two returns belong to the same stock and are available for sale.",
+      "Keep a line for each location. Record the part number, quantity and condition there, then total the lines once by part number. Compare that total with the system quantity at the agreed cut-off. Separate the location mismatch from any quantity difference.",
+      "At the morning review, pick five parts held in multiple bins. Ask a second person to find each one using only the system location. For every failed pick, agree who will correct the record or move the stock, and when the team will test it again."
+    ],
+    "sources": []
+  }
+]
