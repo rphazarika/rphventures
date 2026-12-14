@@ -4,6 +4,119 @@
   "version": "web-preview-1",
   "issues": [
     {
+      "number": "048",
+      "date": "2026-12-14",
+      "status": "draft",
+      "category": "MARKET INTELLIGENCE & AFTERSALES",
+      "featureDesk": "SERVICE",
+      "title": "November's two-wheeler rush is tomorrow's workshop workload.",
+      "summary": "November two-wheeler registrations rose sharply. Use actual local delivery cohorts and manufacturer maintenance intervals to plan first-service capacity, rather than extrapolating festive retail growth.",
+      "sourceNote": "FADA release dated 7 December 2026; November 2026 and April–November 2026, compared with corresponding 2025 periods. Registration-based retail; collated on 4 December 2026.",
+      "metrics": [
+        {
+          "value": "33,85,408",
+          "label": "Two-wheeler registrations",
+          "context": "November 2026, FADA-covered RTOs"
+        },
+        {
+          "value": "+28.03%",
+          "label": "November year-on-year growth",
+          "context": "Base: 26,44,230 in November 2025"
+        },
+        {
+          "value": "+11.46%",
+          "label": "April–November year-on-year growth",
+          "context": "1,67,79,449 vs 1,50,54,071 in 2025"
+        }
+      ],
+      "reportingType": "Registration-based retail data, not OEM wholesales or survey responses; finality not specified.",
+      "intro": [
+        "FADA's November 2026 release reports 33,85,408 two-wheeler registrations, compared with 26,44,230 in November 2025. April–November registrations rose from 1,50,54,071 in 2025 to 1,67,79,449 in 2026. The November growth rate was 28.03%, compared with 11.46% over the eight-month period.",
+        "FADA attributes part of the November surge to the later festive calendar. A registration surge does not directly measure the number of vehicles that will report to any particular workshop."
+      ],
+      "interpretation": {
+        "heading": "Plan first-service capacity from actual deliveries",
+        "points": [
+          "Group local deliveries by date and model. Identify first-service eligibility using the applicable OEM time or distance interval and known usage information.",
+          "Compare expected appointment labour hours with available skilled productive hours. Offer staggered slots and check parts readiness before confirming them.",
+          "Track completion by VIN against the same eligible cohort. Do not treat the national growth rate as a workshop demand forecast."
+        ]
+      },
+      "desks": [
+        {
+          "slug": "sales",
+          "name": "SALES",
+          "number": "01",
+          "headline": "Build a clean delivery cohort",
+          "check": "Review November deliveries for VIN, delivery date, applicable first-service schedule and consented contact details.",
+          "metric": "Delivery records with all four fields ÷ November delivery records reviewed (%)",
+          "rationale": "Aftersales planning starts with accurate handover records."
+        },
+        {
+          "slug": "service",
+          "name": "SERVICE",
+          "number": "02",
+          "headline": "Balance the coming week's load",
+          "check": "Estimate labour hours for confirmed next-seven-day appointments and compare with available skilled productive hours.",
+          "metric": "Confirmed appointment labour hours ÷ available productive hours for the same seven days (%)",
+          "rationale": "Prevent overbooking without guessing from national sales."
+        },
+        {
+          "slug": "spares",
+          "name": "SPARES",
+          "number": "03",
+          "headline": "Prepare maintenance kits",
+          "check": "Match next-seven-day confirmed first-service appointments with model-specific required parts and available stock.",
+          "metric": "Appointments with all required parts available ÷ first-service appointments reviewed (%)",
+          "rationale": "Reduce preventable parts-related delays."
+        },
+        {
+          "slug": "used-cars",
+          "name": "USED CARS",
+          "number": "04",
+          "headline": "Check service history before appraisal",
+          "check": "Verify maintenance history for proposed used-vehicle acquisitions; explicitly record gaps.",
+          "metric": "Appraisals with history verified or gaps recorded ÷ appraisals reviewed (%)",
+          "rationale": "Unknown maintenance history needs explicit valuation review."
+        },
+        {
+          "slug": "accounts",
+          "name": "ACCOUNTS",
+          "number": "05",
+          "headline": "Reconcile first-service recoveries",
+          "check": "Match closed first-service ROs to applicable customer, internal or OEM reimbursement terms and settlement evidence.",
+          "metric": "Amount due but unreconciled on first-service reimbursements (INR)",
+          "rationale": "A completed job does not necessarily mean a settled claim."
+        }
+      ],
+      "huddleTitle": "One delivery cohort. One capacity decision.",
+      "huddleSummary": "Use anonymised records from one delivery week. Identify the next service-due cohort, one capacity or parts constraint, the action owner and deadline.",
+      "huddle": [
+        "0–3 min: SALES validates a sample delivery cohort and due dates.",
+        "3–6 min: SERVICE compares confirmed hours with available capacity.",
+        "6–9 min: SPARES checks required maintenance parts.",
+        "9–12 min: USED CARS reviews one maintenance-history exception.",
+        "12–15 min: ACCOUNTS checks reimbursement exposure; agree an owner and deadline."
+      ],
+      "limitations": [
+        "FADA's data snapshot was collated on 4 December 2026 from 1,469 of 1,470 RTOs in collaboration with MoRTH. Finality is not specified; figures may be revised. The report's Telangana exclusions concern 3W, CV and tractors in November, not the two-wheeler figures used here.",
+        "Different festive timing limits month-to-month and year-on-year interpretation. The eight-month figure includes November and is not a separate independent sample.",
+        "Registration volumes are not manufacturer dispatches, survey findings, individual dealer deliveries or confirmed service appointments. No service-inflow forecast is claimed.",
+        "KPIs and checks are RPHV recommendations, not OEM benchmarks. Use matching periods and cohorts; a zero denominator is N/A."
+      ],
+      "sources": [
+        {
+          "publisher": "Federation of Automobile Dealers Associations (FADA)",
+          "title": "FADA Releases Nov’26 Vehicle Retail Data",
+          "published": "2026-12-07",
+          "period": "2026-11-01 to 2026-11-30 vs November 2025; 2026-04-01 to 2026-11-30 vs April–November 2025; collation 2026-12-04",
+          "type": "Primary industry association registration-data release; page 4 tables and page 7 disclaimer",
+          "url": "https://fada.in/images/press-release/16b1629a8e2526FADA%20Releases%20November%202026%20Vehicle%20Retail%20Data.pdf"
+        }
+      ],
+      "corrections": []
+    },
+    {
       "number": "047",
       "date": "2026-12-13",
       "status": "draft",
