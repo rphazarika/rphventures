@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-14",
+    "category": "Used Cars",
+    "format": "Quick Insight",
+    "title": "Thirty days in stock. Only six days on sale?",
+    "summary": "Before cutting the price of an ageing used car, check when a buyer could first inspect it.",
+    "image": "used",
+    "paragraphs": [
+      "Two used cars reach the 30-day mark on the same morning. Would you reduce both prices?",
+      "In this hypothetical example, the dealership acquired both cars on 1 November. On 1 December, 30 days have elapsed. The first car was ready for customers on 3 November. The second needed dent repairs and upholstery work until 25 November.",
+      "That gives the first car 28 days of availability and the second just six. A price cut on the second car could hide a 24-day preparation delay.",
+      "Keep the acquisition date to track how long the dealership has held each car. Record a second date when a salesperson could first show the finished car to a customer. Keep the listing date separate. A buyer can see a photograph online while the car is still at the bodyshop.",
+      "At the next stock review, ask the used-car manager to check the ten oldest cars. For each, identify where the days went. If a car was ready for weeks, review enquiries, viewings and comparable asking prices. If preparation took most of the month, find the longest wait between jobs and assign someone to shorten it.",
+      "For the next ten comparable purchases, check whether the median time from acquisition to readiness falls without an increase in rework."
+    ],
+    "headings": {
+      "3": "Keep both dates",
+      "4": "Review the ten oldest cars"
+    },
+    "takeaway": "Before approving a markdown, ask how many days a buyer could actually inspect the car.",
+    "sources": []
+  },
+  {
     "date": "2026-12-13",
     "category": "Spare Parts",
     "title": "One part, three bins. Is there really a shortage?",
