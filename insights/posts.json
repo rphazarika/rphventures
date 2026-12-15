@@ -1,5 +1,67 @@
 [
   {
+    "date": "2026-12-15",
+    "category": "Accounts",
+    "format": "Management Perspective",
+    "title": "The fleet operator says it has paid. Which invoices are still due?",
+    "summary": "A single bank transfer can settle several workshop bills, and the order in which accounts checks the evidence can spare a customer a needless payment reminder.",
+    "image": "accounts",
+    "paragraphs": [
+      "At 10 am, the service manager has to decide whether to call a fleet operator about six overdue workshop bills. The fleet manager has already sent a payment reference. Accounts can see the money in the bank. Why are all six invoices still on the list?",
+      "Consider a hypothetical dealership where three branches service vehicles for one fleet. Each branch sends its own invoices. The fleet operator makes one transfer from head office and emails the invoice details to the service adviser who coordinated the repairs. The bank entry reaches accounts. The email stays with the adviser.",
+      "Now every branch has a genuine question about its own bills. If all three call, the same customer has to explain one payment three times.",
+      "The six invoices total ₹1,80,000. Accounts has confirmed a credit of ₹1,35,000 from this operator. It also knows that the operator has other, more recent invoices. At this point, simply subtracting the credit from the overdue total gives a plausible answer of ₹45,000. It also assumes the customer intended the entire transfer for these six bills.",
+      "The adviser forwards the payment details. They identify two invoices from the first branch worth ₹70,000 together, one from the second for ₹40,000 and one from the third for ₹25,000. All four appear on the overdue list. Their references and amounts agree with the confirmed credit.",
+      "That leaves two invoices. The operator has queried a ₹30,000 labour charge on one. The other, for ₹15,000, has no recorded dispute or matching receipt. The service manager now has a specific payment question and a separate job for the adviser who prepared the estimate.",
+      "Notice what changed. The dealership received no additional money during the review. It established which four bills the transfer covered, who could explain the fifth and which bill to raise with the customer. The ₹30,000 remains outstanding while the team checks the query.",
+      "Suppose instead that the operator’s payment details named ₹25,000 of newer work in place of the third branch’s overdue bill. Only ₹1,10,000 of the transfer would then apply to the overdue list. The overdue balance would be ₹70,000, even though the bank statement looked exactly the same.",
+      "That is why a familiar payer name and a convenient total are weak grounds for closing particular invoices. If the details are missing, one person can ask the fleet office which bills the payment covers. The branches can see that request and avoid sending competing demands.",
+      "Start with the point where the information split. Give the adviser a single place to forward payment details, including the transfer reference, branch and invoice numbers. Ask the accounts lead to match those details against the bank entry and check whether another branch has already used the reference. One transfer can cover many invoices. The total allocated across them should never exceed that receipt.",
+      "There is a useful challenge to this approach. What if the real problem is slow payment? If most overdue bills have no corresponding bank credit, spending another hour searching advisers’ inboxes will achieve little. Put those accounts back on the collection list. Where the evidence points to repeated invoice queries, ask the service head to examine the estimates and approvals behind them.",
+      "The accounts lead can test this over two weeks. In week one, take the first 20 proposed fleet reminders under the current process. In week two, repeat the check after introducing the shared handover. Use the same branches and the same rule for selecting reminders both weeks.",
+      "Before sending each reminder, check whether it includes a bill already covered by a confirmed receipt and matching invoice details. Correct any errors. Count each affected reminder once, even if it contains several such bills. A drop from five out of 20 to two out of 20, for example, would take the error rate from 25% to 10%.",
+      "Check how many genuinely unpaid, undisputed bills missed their agreed follow-up date in each group. If that number rises, find out whether the extra checks held up valid calls. A cleaner reminder list is little comfort if the team lets overdue payments drift."
+    ],
+    "headings": {
+      "3": "What the bank entry can tell you",
+      "7": "The same credit can leave a different balance",
+      "9": "Give one person the whole payment picture",
+      "11": "Check whether the change worked"
+    },
+    "takeaway": "Ask the accounts lead to trace one multi-branch receipt from the bank entry to the individual invoices before releasing the next fleet reminder.",
+    "sources": [],
+    "table": {
+      "after": 5,
+      "caption": "Hypothetical breakdown of the six overdue invoices after matching the transfer",
+      "columns": [
+        "Finding",
+        "Bills",
+        "Amount",
+        "Next action"
+      ],
+      "rows": [
+        [
+          "Payment matched",
+          "4",
+          "₹1,35,000",
+          "Allocate receipt"
+        ],
+        [
+          "Charge queried",
+          "1",
+          "₹30,000",
+          "Check estimate"
+        ],
+        [
+          "Payment outstanding, no query",
+          "1",
+          "₹15,000",
+          "Confirm payment date"
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-14",
     "category": "Used Cars",
     "format": "Quick Insight",
