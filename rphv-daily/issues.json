@@ -4,6 +4,119 @@
   "version": "web-preview-1",
   "issues": [
     {
+      "number": "049",
+      "date": "2026-12-15",
+      "status": "draft",
+      "category": "MARKET INTELLIGENCE & DELIVERY RELIABILITY",
+      "featureDesk": "SALES",
+      "title": "A booking deserves a credible delivery date.",
+      "summary": "Mahindra reported nearly flat November domestic utility-vehicle sales despite stronger fiscal-year-to-date growth, and cited production constraints. Dealers should distinguish customer demand from supply availability and manage delivery commitments against evidence.",
+      "sourceNote": "Mahindra & Mahindra, 1 December 2026; November 2026 vs November 2025 and April–November 2026 vs April–November 2025. Manufacturer domestic sales, not retail registrations.",
+      "metrics": [
+        {
+          "value": "56,424",
+          "label": "Domestic utility-vehicle sales",
+          "context": "November 2026; 56,336 in November 2025"
+        },
+        {
+          "value": "+0.16%",
+          "label": "November YoY growth",
+          "context": "RPHV calculation; base 56,336 units"
+        },
+        {
+          "value": "+14.66%",
+          "label": "April–November YoY growth",
+          "context": "487,904 vs 425,530 units; RPHV calculation"
+        }
+      ],
+      "reportingType": "OEM-reported domestic sales (wholesale measure), not retail registrations or survey data; finality not specified.",
+      "intro": [
+        "Mahindra's 1 December release records 56,424 domestic utility-vehicle sales in November 2026, against 56,336 a year earlier. April–November sales were 487,904 versus 425,530 in the preceding fiscal year. The company cited holiday schedules, planned maintenance and workforce absences at plants and suppliers as production constraints.",
+        "The monthly figures and the fiscal-year-to-date figures describe different windows, not independent samples. The manufacturer does not quantify the lost production or the impact on individual dealer delivery schedules."
+      ],
+      "interpretation": {
+        "heading": "Manage delivery commitments with evidence",
+        "points": [
+          "Maintain distinct records for customer demand, OEM allocation, physical receipt and handover readiness. Do not substitute an expected allocation for a confirmed VIN.",
+          "For every booking due in the next seven days, verify the latest supply status, promised date and next customer update. Flag uncertain dates instead of giving an unsupported assurance.",
+          "Where a delay is likely, offer the customer a transparent revised timeline or an acceptable alternative without changing the order without consent."
+        ]
+      },
+      "desks": [
+        {
+          "slug": "sales",
+          "name": "SALES",
+          "number": "01",
+          "headline": "Validate the promised date",
+          "check": "Review bookings due in the next seven days against confirmed VIN or written allocation ETA, finance and delivery readiness.",
+          "metric": "Bookings due within seven days without a verified feasible delivery date (count)",
+          "rationale": "A booking and a deliverable vehicle are different stages."
+        },
+        {
+          "slug": "service",
+          "name": "SERVICE",
+          "number": "02",
+          "headline": "Protect pre-delivery inspection time",
+          "check": "Match incoming allocated VINs to planned PDI slots; do not release a vehicle with unresolved release-blocking defects.",
+          "metric": "Due handovers with completed PDI approval ÷ handovers due and physically received (%)",
+          "rationale": "Delivery pressure must not override release quality."
+        },
+        {
+          "slug": "spares",
+          "name": "SPARES",
+          "number": "03",
+          "headline": "Match parts to a real arrival",
+          "check": "Review accessory reservations for delayed VINs; confirm fitment, stock and revised installation date.",
+          "metric": "Delayed-VIN accessory reservations with verified revised plan ÷ delayed-VIN reservations reviewed (%)",
+          "rationale": "Prevent stranded accessories and missed installation commitments."
+        },
+        {
+          "slug": "used-cars",
+          "name": "USED CARS",
+          "number": "04",
+          "headline": "Protect the exchange customer",
+          "check": "Reconfirm exchange valuation validity and pickup date for delayed new-car handovers; document any agreed changes.",
+          "metric": "Delayed exchange-linked bookings with revalidated terms ÷ delayed exchange-linked bookings reviewed (%)",
+          "rationale": "New-car delays can affect exchange commitments."
+        },
+        {
+          "slug": "accounts",
+          "name": "ACCOUNTS",
+          "number": "05",
+          "headline": "Trace advance exposure",
+          "check": "Reconcile deposits on delayed bookings with customer ledgers, cancellation terms and approved refund requests.",
+          "metric": "Approved booking refunds past committed due date and unpaid (INR)",
+          "rationale": "A supply delay should not become an unexplained financial dispute."
+        }
+      ],
+      "huddleTitle": "One delayed booking. One credible recovery plan.",
+      "huddleSummary": "Use an anonymised delayed booking and its linked records where applicable. Record the evidence, revised commitment, responsible person and next customer-update deadline.",
+      "huddle": [
+        "0–3 min: SALES verifies allocation, ETA and customer promise.",
+        "3–6 min: SERVICE checks physical receipt and PDI capacity.",
+        "6–9 min: SPARES checks accessory availability and installation plan.",
+        "9–12 min: USED CARS checks linked exchange terms, if applicable.",
+        "12–15 min: ACCOUNTS reconciles the advance/refund exposure; assign action owners and deadlines."
+      ],
+      "limitations": [
+        "Mahindra's domestic UV figures include subsidiary Mahindra Electric Automobile Limited; exports are excluded from these UV figures. The numbers are company-specific, not all-India market totals. Finality is not specified.",
+        "Growth is calculated as (current minus prior) divided by prior, rounded to two decimal places. April–November includes November. No estimate of lost production, waiting periods, retail demand or dealer profitability is made.",
+        "SIAM's 14 December 2026 November release was listed on its official homepage but its detailed release could not be retrieved; newer SIAM figures and comparisons are withheld pending primary-source verification.",
+        "All operational metrics are RPHV recommendations, not OEM standards. Record zero denominators as N/A and use matching cohorts."
+      ],
+      "sources": [
+        {
+          "publisher": "Mahindra & Mahindra Ltd.",
+          "title": "Mahindra Auto clocks 56,424 SUVs and 1,05,624 total vehicle sales in November 2026",
+          "published": "2026-12-01",
+          "period": "2026-11-01 to 2026-11-30 vs November 2025; April–November FY2026–27 vs April–November FY2025–26",
+          "type": "Primary OEM monthly sales release; domestic passenger vehicle table and UV subsidiary footnote",
+          "url": "https://www.mahindra.com/news-room/press-release/en/mahindra-auto-clocks-56424-suvs-and-105624-total-vehicle-sales-in-november-2026"
+        }
+      ],
+      "corrections": []
+    },
+    {
       "number": "048",
       "date": "2026-12-14",
       "status": "draft",
