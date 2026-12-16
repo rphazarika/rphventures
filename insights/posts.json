@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-16",
+    "category": "Management",
+    "format": "Quick Insight",
+    "title": "Both branches improved. Why did the group’s booking rate fall?",
+    "summary": "A change in each branch’s share of test drive customers can hide an improvement in both teams’ booking rates.",
+    "image": "meeting",
+    "paragraphs": [
+      "The dealer principal wants refresher training for both sales teams. The group’s booking rate has slipped, yet both branch managers report an improvement. Can all three figures be right?",
+      "In this hypothetical example, group customers by the month and branch of their first test drive. Count each person once. Check who booked within seven days, allowing everyone the full week.",
+      "In April, 40 of 100 customers at Branch A booked, against 8 of 40 at Branch B. Together, that is 48 bookings from 140 customers, or 34.3%.",
+      "In May, 18 of 40 customers at Branch A booked, as did 25 of 100 at Branch B. Together, that is 43 bookings from 140 customers, or 30.7%.",
+      "Branch A improved from 40% to 45%. Branch B improved from 20% to 25%. But this time, most customers took their test drive at the branch with the lower booking rate.",
+      "Apply May’s rates to April’s customer numbers. Branch A would have secured 45 bookings and Branch B another 10. That makes 55 out of 140, or 39.3%.",
+      "Ask the general manager to repeat this check each month. If the rate still falls with the branch mix held steady, look for a decline within a branch. Here, the first question is why test drives shifted to Branch B."
+    ],
+    "headings": {
+      "2": "The two monthly reports",
+      "5": "Hold the branch mix steady"
+    },
+    "takeaway": "Before approving group training, ask the general manager to apply this month’s booking rates to last month’s customer numbers at each branch.",
+    "sources": []
+  },
+  {
     "date": "2026-12-15",
     "category": "Accounts",
     "format": "Management Perspective",
