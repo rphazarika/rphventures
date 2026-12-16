@@ -4,6 +4,128 @@
   "version": "web-preview-1",
   "issues": [
     {
+      "number": "050",
+      "date": "2026-12-16",
+      "status": "draft",
+      "category": "WARRANTY MANAGEMENT & CUSTOMER TRUST",
+      "featureDesk": "USED CARS",
+      "title": "A warranty promise should survive the handover.",
+      "summary": "Honda's ALPHA launch specifies distinct warranty limits for the vehicle, electric motor and lithium-ion battery. Its announced battery replacement coverage continues across ownership transfers. Dealerships should make warranty eligibility traceable to the VIN, rather than relying on verbal assurances.",
+      "sourceNote": "Honda Cars India, 2 and 3 December 2026; launch on 2 December and production announcement on 3 December. Showroom arrivals planned from mid-December; deliveries scheduled from January 2027.",
+      "metrics": [
+        {
+          "value": "3 years",
+          "label": "Vehicle warranty",
+          "context": "Unlimited kilometres; lithium-ion battery excluded"
+        },
+        {
+          "value": "5 years / 1 lakh km",
+          "label": "Electric motor warranty",
+          "context": "Whichever limit is reached first"
+        },
+        {
+          "value": "10 years / 2 lakh km",
+          "label": "Lithium-ion battery warranty",
+          "context": "Earlier limit applies; replacement coverage across ownership transfers"
+        }
+      ],
+      "reportingType": "OEM launch and production announcements; warranty specifications and prospective milestones, not sales, registrations or survey data.",
+      "intro": [
+        "Honda Cars India launched the ALPHA electric SUV in India on 2 December 2026 and announced production at Tapukara, Rajasthan, on 3 December. The company plans showroom arrivals from mid-December and customer deliveries from January 2027.",
+        "The launch notice specifies a three-year vehicle warranty without a distance cap, excluding the lithium-ion battery; a five-year or 100,000-km motor warranty; and a ten-year or 200,000-km battery warranty. The earlier limit applies to each of the latter two. Honda states that battery replacement coverage continues across ownership transfers. These are announced terms, not individual claim approvals."
+      ],
+      "interpretation": {
+        "heading": "Build a warranty record that travels with the VIN",
+        "points": [
+          "Record the OEM warranty start date, component-specific limits, current odometer and applicable policy reference. Explain exclusions before delivery.",
+          "For used-car appraisals, verify remaining coverage and any ownership-transfer steps through authorised OEM records. Do not treat a resale as a reset of the original warranty.",
+          "Separate warranty eligibility, diagnosis, claim approval and reimbursement. A long advertised warranty alone does not establish a guaranteed repair or resale value."
+        ]
+      },
+      "desks": [
+        {
+          "slug": "sales",
+          "name": "SALES",
+          "number": "01",
+          "headline": "Explain coverage component by component",
+          "check": "Sample handover files for written warranty limits, exclusions and customer acknowledgement.",
+          "metric": "Files with all three items ÷ handover files reviewed (%)",
+          "rationale": "Prevent broad verbal promises that exceed written terms."
+        },
+        {
+          "slug": "service",
+          "name": "SERVICE",
+          "number": "02",
+          "headline": "Verify entitlement before promising approval",
+          "check": "Check VIN, warranty start date, odometer and applicable OEM policy before quoting a warranty decision.",
+          "metric": "Warranty enquiries with all four fields recorded ÷ warranty enquiries reviewed (%)",
+          "rationale": "Eligibility and claim approval are distinct."
+        },
+        {
+          "slug": "spares",
+          "name": "SPARES",
+          "number": "03",
+          "headline": "Trace replaced components",
+          "check": "Match warranty replacement parts to VIN, repair order and required serial or return record.",
+          "metric": "Warranty issue lines missing required traceability (count)",
+          "rationale": "Traceable records support claim review and returns."
+        },
+        {
+          "slug": "used-cars",
+          "name": "USED CARS",
+          "number": "04",
+          "headline": "Verify remaining coverage before valuation",
+          "check": "Confirm warranty balance and transfer requirements through OEM records for used EV appraisals; flag unknowns.",
+          "metric": "Appraisals with verified remaining coverage and transfer status ÷ used EV appraisals reviewed (%)",
+          "rationale": "Residual coverage can inform valuation but is not a resale guarantee."
+        },
+        {
+          "slug": "accounts",
+          "name": "ACCOUNTS",
+          "number": "05",
+          "headline": "Reconcile warranty receivables",
+          "check": "Match approved claim amounts and due dates against actual OEM credits.",
+          "metric": "Approved warranty receivables past contractual due date (INR)",
+          "rationale": "Claim approval is not cash receipt."
+        }
+      ],
+      "huddleTitle": "One VIN. One verified warranty record.",
+      "huddleSummary": "Use an anonymised existing vehicle record, not a hypothetical ALPHA delivery. Record policy reference, evidence gaps, responsible person and resolution deadline.",
+      "huddle": [
+        "0–3 min: SALES reviews the written warranty explanation.",
+        "3–6 min: SERVICE checks eligibility against the OEM record.",
+        "6–9 min: SPARES traces one replacement part, if applicable.",
+        "9–12 min: USED CARS checks remaining coverage and transfer rules.",
+        "12–15 min: ACCOUNTS checks a linked claim or records N/A; assign owners and deadlines."
+      ],
+      "limitations": [
+        "The releases concern the Indian-market Honda ALPHA. The vehicle warranty excludes the lithium-ion battery. Motor and battery limits use the earlier of elapsed years and distance travelled.",
+        "Full claim eligibility, exclusions, battery-health thresholds, start-date rules and transfer procedures are not established by the press releases; obtain the applicable OEM warranty documentation before advising on a specific VIN.",
+        "Showroom arrivals and January deliveries are planned, not verified completed events. No sales volumes, wholesale dispatches, retail registrations, survey results or guaranteed resale values are claimed.",
+        "SIAM November statistics were reported by secondary outlets but the original detailed release was not retrieved; those figures are withheld.",
+        "All desk metrics are RPHV recommendations, not OEM benchmarks. Use matching cohorts and record zero denominators as N/A."
+      ],
+      "sources": [
+        {
+          "publisher": "Honda Cars India Ltd.",
+          "title": "Honda ALPHA makes Global Debut in India, Heralding a New Era of Electric Mobility for Honda",
+          "published": "2026-12-02",
+          "period": "Launch announcement, 2 December 2026; prospective deliveries from January 2027",
+          "type": "Primary OEM launch release; warranty section and disclaimer 2",
+          "url": "https://www.hondacarindia.com/press-release/honda-alpha-makes-global-debut-in-india-heralding-electric-mobility"
+        },
+        {
+          "publisher": "Honda Cars India Ltd.",
+          "title": "Honda Cars India Commences Production of its First Electric SUV, Honda ALPHA, in India",
+          "published": "2026-12-03",
+          "period": "Production announcement, 3 December 2026; prospective showroom arrivals from mid-December 2026",
+          "type": "Primary OEM production release",
+          "url": "https://www.hondacarindia.com/press-release/honda-commences-production-first-electric-suv-alpha"
+        }
+      ],
+      "corrections": []
+    },
+    {
       "number": "049",
       "date": "2026-12-15",
       "status": "draft",
