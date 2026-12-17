@@ -60,82 +60,109 @@
     "category": "Management",
     "format": "Quick Insight",
     "title": "Both branches improved. Why did the group’s booking rate fall?",
-    "summary": "A change in each branch’s share of test drive customers can hide an improvement in both teams’ booking rates.",
+    "summary": "Two branches can improve their own booking rates while the dealership group's overall rate falls, simply because more customers have shifted to the branch with the lower rate.",
     "image": "meeting",
     "paragraphs": [
-      "The dealer principal wants refresher training for both sales teams. The group’s booking rate has slipped, yet both branch managers report an improvement. Can all three figures be right?",
-      "In this hypothetical example, group customers by the month and branch of their first test drive. Count each person once. Check who booked within seven days, allowing everyone the full week.",
-      "In April, 40 of 100 customers at Branch A booked, against 8 of 40 at Branch B. Together, that is 48 bookings from 140 customers, or 34.3%.",
-      "In May, 18 of 40 customers at Branch A booked, as did 25 of 100 at Branch B. Together, that is 43 bookings from 140 customers, or 30.7%.",
-      "Branch A improved from 40% to 45%. Branch B improved from 20% to 25%. But this time, most customers took their test drive at the branch with the lower booking rate.",
-      "Apply May’s rates to April’s customer numbers. Branch A would have secured 45 bookings and Branch B another 10. That makes 55 out of 140, or 39.3%.",
-      "Ask the general manager to repeat this check each month. If the rate still falls with the branch mix held steady, look for a decline within a branch. Here, the first question is why test drives shifted to Branch B."
+      "Both branch managers report better booking rates this month. Yet the group report shows a decline. Before asking either manager to explain poor performance, check where the customers came from.",
+      "Take a hypothetical group with two branches. Count customers who took a test drive and then booked within seven days. The table shows two months for the same two branches.",
+      "Branch A improved from 40% to 45%. Branch B improved from 20% to 25%. Yet the group fell from 34.3% to 30.7%. The group had 140 test-drive customers in both months, but bookings dropped from 48 to 43.",
+      "Why? In April, Branch A handled 100 customers. In May, it handled only 40. Branch B, which still converts fewer customers into bookings, handled more of the group's test drives in May.",
+      "The group manager should review why test drives shifted to Branch B. Was it vehicle availability, a local event or a genuine shift in demand? Compare booking rates for similar models and customer groups before deciding where support is needed.",
+      "Next month, review both branch-wise booking rates and the number of test-drive customers at each branch. If Branch B improves further with similar customer numbers and types, the improvement should show in its bookings."
     ],
     "headings": {
-      "2": "The two monthly reports",
-      "5": "Hold the branch mix steady"
+      "1": "A simple example",
+      "3": "What changed?",
+      "5": "What to check next month"
     },
-    "takeaway": "Before approving group training, ask the general manager to apply this month’s booking rates to last month’s customer numbers at each branch.",
-    "sources": []
+    "takeaway": "Review branch-wise booking rates together with test-drive volumes before deciding which branch needs support.",
+    "sources": [],
+    "table": {
+      "after": 1,
+      "caption": "Hypothetical example: bookings out of test-drive customers",
+      "columns": [
+        "Branch",
+        "April",
+        "May"
+      ],
+      "rows": [
+        [
+          "A",
+          "40 / 100 (40%)",
+          "18 / 40 (45%)"
+        ],
+        [
+          "B",
+          "8 / 40 (20%)",
+          "25 / 100 (25%)"
+        ],
+        [
+          "Group",
+          "48 / 140 (34.3%)",
+          "43 / 140 (30.7%)"
+        ]
+      ]
+    }
   },
   {
     "date": "2026-12-15",
     "category": "Accounts",
     "format": "Management Perspective",
     "title": "The fleet operator says it has paid. Which invoices are still due?",
-    "summary": "A single bank transfer can settle several workshop bills, and the order in which accounts checks the evidence can spare a customer a needless payment reminder.",
+    "summary": "Matching a customer's payment to individual invoices can prevent unnecessary reminders and help the accounts team focus on money that is actually due.",
     "image": "accounts",
     "paragraphs": [
-      "At 10 am, the service manager has to decide whether to call a fleet operator about six overdue workshop bills. The fleet manager has already sent a payment reference. Accounts can see the money in the bank. Why are all six invoices still on the list?",
-      "Consider a hypothetical dealership where three branches service vehicles for one fleet. Each branch sends its own invoices. The fleet operator makes one transfer from head office and emails the invoice details to the service adviser who coordinated the repairs. The bank entry reaches accounts. The email stays with the adviser.",
-      "Now every branch has a genuine question about its own bills. If all three call, the same customer has to explain one payment three times.",
-      "The six invoices total ₹1,80,000. Accounts has confirmed a credit of ₹1,35,000 from this operator. It also knows that the operator has other, more recent invoices. At this point, simply subtracting the credit from the overdue total gives a plausible answer of ₹45,000. It also assumes the customer intended the entire transfer for these six bills.",
-      "The adviser forwards the payment details. They identify two invoices from the first branch worth ₹70,000 together, one from the second for ₹40,000 and one from the third for ₹25,000. All four appear on the overdue list. Their references and amounts agree with the confirmed credit.",
-      "That leaves two invoices. The operator has queried a ₹30,000 labour charge on one. The other, for ₹15,000, has no recorded dispute or matching receipt. The service manager now has a specific payment question and a separate job for the adviser who prepared the estimate.",
-      "Notice what changed. The dealership received no additional money during the review. It established which four bills the transfer covered, who could explain the fifth and which bill to raise with the customer. The ₹30,000 remains outstanding while the team checks the query.",
-      "Suppose instead that the operator’s payment details named ₹25,000 of newer work in place of the third branch’s overdue bill. Only ₹1,10,000 of the transfer would then apply to the overdue list. The overdue balance would be ₹70,000, even though the bank statement looked exactly the same.",
-      "That is why a familiar payer name and a convenient total are weak grounds for closing particular invoices. If the details are missing, one person can ask the fleet office which bills the payment covers. The branches can see that request and avoid sending competing demands.",
-      "Start with the point where the information split. Give the adviser a single place to forward payment details, including the transfer reference, branch and invoice numbers. Ask the accounts lead to match those details against the bank entry and check whether another branch has already used the reference. One transfer can cover many invoices. The total allocated across them should never exceed that receipt.",
-      "There is a useful challenge to this approach. What if the real problem is slow payment? If most overdue bills have no corresponding bank credit, spending another hour searching advisers’ inboxes will achieve little. Put those accounts back on the collection list. Where the evidence points to repeated invoice queries, ask the service head to examine the estimates and approvals behind them.",
-      "The accounts lead can test this over two weeks. In week one, take the first 20 proposed fleet reminders under the current process. In week two, repeat the check after introducing the shared handover. Use the same branches and the same rule for selecting reminders both weeks.",
-      "Before sending each reminder, check whether it includes a bill already covered by a confirmed receipt and matching invoice details. Correct any errors. Count each affected reminder once, even if it contains several such bills. A drop from five out of 20 to two out of 20, for example, would take the error rate from 25% to 10%.",
-      "Check how many genuinely unpaid, undisputed bills missed their agreed follow-up date in each group. If that number rises, find out whether the extra checks held up valid calls. A cleaner reminder list is little comfort if the team lets overdue payments drift."
+      "A fleet customer tells your accounts team that it has already paid ₹1,35,000. Your outstanding report still shows six overdue invoices totalling ₹1,80,000. The customer's next vehicle is due for service tomorrow. Should the team chase all six invoices or accept that the customer has paid most of the amount?",
+      "First establish which invoices the payment was meant to settle. A bank statement tells you that money has arrived. The invoice register tells you which bills are still shown as unpaid. The two records need to agree before the team decides how much to follow up.",
+      "Consider a hypothetical fleet customer who services vehicles across three branches. The accounts team finds one bank credit of ₹1,35,000. A service adviser also has the customer's email mentioning the invoice numbers against which the payment was made.",
+      "After checking the invoice numbers and the payment details, the team can match the full amount to five invoices across the three branches. The sixth invoice is for ₹45,000. The table shows how the amounts are now recorded.",
+      "The outstanding amount has reduced from ₹1,80,000 to ₹45,000. If the accounts team had called the customer asking for the original amount, it would have chased ₹1,35,000 that it had already received.",
+      "Now suppose the customer has questioned ₹30,000 of the remaining invoice because of a particular charge. The customer agrees that the other ₹15,000 is due. This needs two different actions. The service manager must review the disputed charge. The accounts team can follow up for the agreed ₹15,000. The total outstanding remains ₹45,000 until the issue and payment are resolved.",
+      "Could the customer's bank transfer have been intended for another bill? Yes. Suppose ₹25,000 was actually paid against a newer invoice rather than against the older six. Only ₹1,10,000 would then reduce the old outstanding. The older invoices would still have ₹70,000 due. A bank credit alone cannot settle this question.",
+      "This is why it is important to request the customer's payment details, match the invoice numbers and check whether the amount has already been recorded elsewhere. Do not simply adjust the oldest invoice because that would make the outstanding report look better.",
+      "One accounts executive should take ownership of matching receipts for customers who use more than one branch. Each branch must share its invoice references and any questions raised by those customers. Keep a short list of unmatched payments and disputed amounts, with the person who must resolve each item.",
+      "Before the next round of payment reminders, the accounts manager can check 20 proposed reminders. How many are asking for money that has already been received or for an amount that has not been properly identified? Correct each reminder before sending it. Repeat the check with 20 comparable reminders after two weeks.",
+      "For example, if five reminders out of 20 needed correction earlier and only two out of 20 need correction later, the rate has fallen from 25% to 10%. Also check whether genuine unpaid balances are still being followed up on time. The aim is to reduce incorrect follow-ups without losing sight of real dues.",
+      "A cleaner outstanding report makes it easier for the dealer principal to decide which customers need attention and which internal issues need action. It also saves the customer's team from explaining the same payment to different branches."
     ],
     "headings": {
-      "3": "What the bank entry can tell you",
-      "7": "The same credit can leave a different balance",
-      "9": "Give one person the whole payment picture",
-      "11": "Check whether the change worked"
+      "1": "Start with two records",
+      "2": "Follow the money",
+      "5": "Separate the dispute from the unpaid amount",
+      "6": "Check one other possibility",
+      "8": "Give someone responsibility",
+      "9": "Test whether reminders improve"
     },
-    "takeaway": "Ask the accounts lead to trace one multi-branch receipt from the bank entry to the individual invoices before releasing the next fleet reminder.",
+    "takeaway": "Have the accounts manager check and match disputed or unmatched payments before the next round of customer reminders.",
     "sources": [],
     "table": {
-      "after": 5,
-      "caption": "Hypothetical breakdown of the six overdue invoices after matching the transfer",
+      "after": 3,
+      "caption": "Hypothetical example: matching ₹1,35,000 to overdue invoices",
       "columns": [
-        "Finding",
-        "Bills",
-        "Amount",
-        "Next action"
+        "Branch",
+        "Amount matched",
+        "Still due"
       ],
       "rows": [
         [
-          "Payment matched",
-          "4",
+          "A",
+          "₹70,000",
+          "₹45,000"
+        ],
+        [
+          "B",
+          "₹40,000",
+          "₹0"
+        ],
+        [
+          "C",
+          "₹25,000",
+          "₹0"
+        ],
+        [
+          "Total",
           "₹1,35,000",
-          "Allocate receipt"
-        ],
-        [
-          "Charge queried",
-          "1",
-          "₹30,000",
-          "Check estimate"
-        ],
-        [
-          "Payment outstanding, no query",
-          "1",
-          "₹15,000",
-          "Confirm payment date"
+          "₹45,000"
         ]
       ]
     }
@@ -145,34 +172,96 @@
     "category": "Used Cars",
     "format": "Quick Insight",
     "title": "Thirty days in stock. Only six days on sale?",
-    "summary": "Before cutting the price of an ageing used car, check when a buyer could first inspect it.",
+    "summary": "A used car's time in stock tells you how long money has been tied up, while its time ready for customers tells you how long the sales team has had to sell it.",
     "image": "used",
     "paragraphs": [
-      "Two used cars reach the 30-day mark on the same morning. Would you reduce both prices?",
-      "In this hypothetical example, the dealership acquired both cars on 1 November. On 1 December, 30 days have elapsed. The first car was ready for customers on 3 November. The second needed dent repairs and upholstery work until 25 November.",
-      "That gives the first car 28 days of availability and the second just six. A price cut on the second car could hide a 24-day preparation delay.",
-      "Keep the acquisition date to track how long the dealership has held each car. Record a second date when a salesperson could first show the finished car to a customer. Keep the listing date separate. A buyer can see a photograph online while the car is still at the bodyshop.",
-      "At the next stock review, ask the used-car manager to check the ten oldest cars. For each, identify where the days went. If a car was ready for weeks, review enquiries, viewings and comparable asking prices. If preparation took most of the month, find the longest wait between jobs and assign someone to shorten it.",
-      "For the next ten comparable purchases, check whether the median time from acquisition to readiness falls without an increase in rework."
+      "Two used cars have been in stock for 30 days. The dealer principal wants to reduce their prices. But has the sales team actually had 30 days to sell both cars?",
+      "Take a hypothetical example. Both cars were bought on 1 November. Car A was cleaned, prepared and ready for customers to see on 3 November. Car B needed repairs and was ready only on 25 November.",
+      "On 1 December, both cars have been in stock for 30 days. But Car A has been ready for customers for 28 days. Car B has been ready for just six days.",
+      "Car A may need a review of its price, enquiries and customer feedback. Car B needs a review of why preparation took 24 days. A discount alone may not solve the second problem.",
+      "The used-car manager should maintain two dates for each vehicle: the purchase date and the first day it was genuinely ready for a customer to see. A listing alone does not mean a vehicle is ready.",
+      "Check the ten oldest cars now. Identify those that spent unusually long getting ready. Compare the average preparation time with the next ten similar acquisitions and check that the quality of preparation is maintained."
     ],
     "headings": {
-      "3": "Keep both dates",
-      "4": "Review the ten oldest cars"
+      "1": "Two cars, two different stories",
+      "3": "Take the right action",
+      "4": "What to record"
     },
-    "takeaway": "Before approving a markdown, ask how many days a buyer could actually inspect the car.",
-    "sources": []
+    "takeaway": "Review the time from purchase to customer readiness separately from the time taken to sell a ready car.",
+    "sources": [],
+    "table": {
+      "after": 2,
+      "caption": "Hypothetical comparison on 1 December",
+      "columns": [
+        "Measure",
+        "Car A",
+        "Car B"
+      ],
+      "rows": [
+        [
+          "Days in stock",
+          "30",
+          "30"
+        ],
+        [
+          "Days preparing",
+          "2",
+          "24"
+        ],
+        [
+          "Days ready",
+          "28",
+          "6"
+        ]
+      ]
+    }
   },
   {
     "date": "2026-12-13",
     "category": "Spare Parts",
     "title": "One part, three bins. Is there really a shortage?",
-    "summary": "Before posting an adjustment, check whether a missing part is sitting on another shelf.",
+    "summary": "A shortage in one bin may disappear when the same part is counted at every relevant location in the warehouse.",
     "paragraphs": [
-      "Suppose the system shows 12 filters in bin A04. The counter finds seven. Before anyone records a shortage of five, ask where the last delivery went.",
-      "In this example, three filters are in an overflow rack and two are in a returns tray. The physical count is 12. The next question is whether the two returns belong to the same stock and are available for sale.",
-      "Keep a line for each location. Record the part number, quantity and condition there, then total the lines once by part number. Compare that total with the system quantity at the agreed cut-off. Separate the location mismatch from any quantity difference.",
-      "At the morning review, pick five parts held in multiple bins. Ask a second person to find each one using only the system location. For every failed pick, agree who will correct the record or move the stock, and when the team will test it again."
+      "The system shows 12 pieces of a part. During a stock count, the auditor finds only seven pieces in the location mentioned in the system. Should the dealer immediately record a shortage of five?",
+      "Consider this hypothetical example. The auditor checks the overflow rack and finds another three pieces. Two more are in the returns tray awaiting inspection. If all 12 pieces belong to the dealership at the time of the count, there is no physical shortage.",
+      "If the two returned pieces cannot yet be issued to a customer, only ten are available for sale. If those pieces still belong to a customer, the dealership actually has ten pieces and must investigate a shortage of two. Ownership and availability both need checking.",
+      "Do not adjust the stock until every relevant location has been checked. Match the exact part number and confirm the status of the returned pieces.",
+      "The parts manager should correct the location records for five such parts. Ask another employee to find and count the same parts using the records alone. Check whether all recorded quantities and locations can be verified without calling the supervisor."
     ],
-    "sources": []
+    "sources": [],
+    "format": "Quick Insight",
+    "image": "bins",
+    "headings": {
+      "1": "Count all locations",
+      "2": "Physical stock and available stock",
+      "4": "A practical check"
+    },
+    "takeaway": "Reconcile quantities across all relevant locations and check ownership and condition before approving a stock adjustment.",
+    "table": {
+      "after": 1,
+      "caption": "Hypothetical physical count",
+      "columns": [
+        "Location",
+        "Pieces"
+      ],
+      "rows": [
+        [
+          "Main bin A04",
+          "7"
+        ],
+        [
+          "Overflow rack",
+          "3"
+        ],
+        [
+          "Returns tray",
+          "2"
+        ],
+        [
+          "Total found",
+          "12"
+        ]
+      ]
+    }
   }
 ]
