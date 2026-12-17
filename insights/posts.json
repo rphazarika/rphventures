@@ -3,65 +3,54 @@
     "date": "2026-12-17",
     "category": "Sales",
     "format": "Management Perspective",
-    "title": "A ₹4,000 discount or a free accessory pack?",
-    "summary": "The cheaper offer for the showroom depends on how many buyers would have paid for the accessories anyway.",
+    "title": "Cash discount or free accessories? Which costs the dealer more?",
+    "summary": "Two simple examples show why the right offer depends on whether the customer was already planning to buy the accessories.",
     "image": "handover",
     "paragraphs": [
-      "A customer has picked a car and asked for ₹4,000 off the final quote. The sales consultant suggests giving away an accessory pack worth ₹6,000 instead. It costs the dealership ₹3,000 to supply and fit. Should the sales manager approve it?",
-      "Before answering, ask the consultant to open the previous quote. Was the customer already buying that pack?",
-      "Take a hypothetical showroom where the pack includes floor mats, mud flaps and a boot mat. Customers who buy it pay ₹6,000 fitted. Assume the dealership bears the full cost of either offer and the vehicle price is otherwise unchanged.",
-      "For now, assume each customer will take delivery under either offer. Use what each buyer would have paid without a concession as the starting point.",
-      "The first buyer has declined the pack. Giving it away adds ₹3,000 to the cost of the sale. A straight discount would reduce the amount collected by ₹4,000. If the buyer is equally happy with either offer, the pack saves the dealership ₹1,000.",
-      "The second buyer has already chosen the pack at ₹6,000 and would keep it even with the ₹4,000 vehicle discount. The fitter will do exactly the same work under either offer.",
-      "Make the pack free and the showroom gives up the entire ₹6,000 it would have collected. Give the discount and it gives up ₹4,000. For this buyer, the discount leaves the showroom ₹2,000 better off.",
-      "It is tempting to count only the ₹3,000 margin lost on the pack. But the dealership still has to supply and fit it. The ₹3,000 cost stays while the ₹6,000 receipt disappears.",
-      "Suppose ten customers take delivery. Six would have declined the pack and four would have bought it. Giving it to the first six costs ₹18,000. Waiving the price for the other four costs ₹24,000 in lost receipts.",
-      "The total comes to ₹42,000. Giving all ten buyers ₹4,000 off would cost ₹40,000. A plan that appeared to save ₹1,000 per car now costs ₹2,000 extra across ten deliveries.",
-      "Change just one assumption. If only three buyers would have paid for the pack, the total falls to ₹39,000. That single buyer changes which offer comes out ahead.",
-      "A pack can appear on every opening quote simply because the showroom includes it by default. Treating every printed line as a customer choice would overstate the sales the dealership stands to lose.",
-      "Look for evidence that the customer selected those items and accepted the fitted price before the discussion on discounts began. A buyer who asked for mats alone belongs in a separate group. Only part of the pack would replace a paid sale.",
-      "There is another reason to reconsider the calculation. A buyer with a fixed spending limit may walk away if the final amount stays unchanged. A free boot mat does little to close that gap. Equally, a buyer who values the full pack may agree to a deal that a smaller discount could not secure.",
-      "For the next four weeks, ask the sales manager to keep the first itemised quote and final offer for each buyer negotiating on one chosen variant. Record the items the buyer selected before the offer, the concession offered and whether delivery took place within 30 days of the offer. Keep mixed offers separate.",
-      "Once everyone has had 30 days, group buyers by their original accessory choices. Within each group, compare the free pack with the discount. For each offer, total the final selling prices of the cars and accessories delivered within 30 days. Deduct the cost of those cars, accessories and fitting.",
-      "Divide that balance by the number of buyers who received that offer in the group, including those who walked away. Count each buyer once. This tells you how much the showroom earned per negotiation before overheads.",
-      "Check whether one offer went mainly to buyers already close to signing. If so, try the comparison again with similar cases before changing policy. If the pack consistently earns more per negotiation through extra deliveries, that is a reason to keep it even when it costs more per car."
+      "A customer asks for a ₹4,000 discount on a new car. The sales consultant offers a free accessory pack worth ₹6,000 instead. The pack costs the dealership ₹3,000, including fitting.",
+      "At first, the free pack looks like the better deal for the dealership. It costs ₹3,000, while the cash discount costs ₹4,000. But there is one important question. Was the customer already planning to buy those accessories?",
+      "Let us take a simple hypothetical example. Assume the dealership makes a profit of ₹20,000 on the car before giving any discount. The accessory pack sells for ₹6,000 and costs ₹3,000. So, selling it separately earns the dealership another ₹3,000. We will ignore taxes and common overheads for this comparison.",
+      "Customer A wants only the car. He has decided against buying the accessory pack.",
+      "If the dealer gives him a ₹4,000 discount, the profit on the sale falls from ₹20,000 to ₹16,000.",
+      "If the dealer gives him the free pack, the car price remains unchanged. The dealer spends ₹3,000 on the accessories and fitting. The profit falls from ₹20,000 to ₹17,000.",
+      "If the customer accepts either offer, the dealer earns ₹1,000 more by giving free accessories.",
+      "Customer B wants the car and has already agreed to buy the accessory pack for ₹6,000. Without any offer, the dealer would earn ₹20,000 on the car plus ₹3,000 on the accessories. That is a total profit of ₹23,000.",
+      "Give Customer B a ₹4,000 discount on the car. The customer still pays for the accessories. The dealer keeps ₹16,000 from the car and ₹3,000 from the pack, making ₹19,000 in total.",
+      "Give him the pack free instead. The dealer earns ₹20,000 on the car, collects nothing for the accessories and spends ₹3,000 to supply and fit them. The total profit is ₹17,000.",
+      "For Customer B, the cash discount leaves the dealer with ₹2,000 more profit.",
+      "The accessory pack still costs ₹3,000 in both cases. What changes is whether the customer would have paid for it. When the dealer makes a planned accessory purchase free, the entire ₹6,000 in accessory sales is given away.",
+      "There is another factor. Customer A may need a lower final price to fit his budget. If he does not value the accessory pack, offering it free may fail to close the sale. The dealership has to consider both the customer's needs and its own profit.",
+      "Ask the sales manager to introduce a simple check for one month. Before discussing any special offer, record which accessories the customer actually wants. Some may appear on a standard quotation even though the customer never agreed to buy them.",
+      "For comparable negotiations on the same model and variant, record the offer made, whether the car was delivered within 30 days of the offer, and how much the dealer earned on the car and accessories after their direct costs. Include customers who walked away.",
+      "Once every buyer has had 30 days to take delivery, compare similar groups of buyers. Suppose each group had 10 negotiations. Which offer resulted in more deliveries? Which group earned more total profit? If the cash discount brought in more profit through extra deliveries, favour it for similar customers. Take differences in buyer budgets and accessory preferences into account."
     ],
     "headings": {
-      "2": "The same pack has two different costs",
-      "8": "Where the saving disappears",
-      "11": "What the first quote can tell you",
-      "14": "Count the deals that fell through"
+      "2": "Let us assume these figures",
+      "3": "Customer A wants only the car",
+      "7": "Customer B wants the car and accessories",
+      "11": "Why the answer changes",
+      "13": "A simple check for the sales manager"
     },
-    "takeaway": "Before approving a free pack, ask the sales consultant which items the buyer had already agreed to pay for and at what price.",
+    "takeaway": "Before approving a free accessory pack, ask the sales consultant whether the customer was already willing to pay for those accessories.",
     "sources": [],
     "table": {
       "after": 10,
-      "caption": "Hypothetical cost of each offer across ten deliveries",
+      "caption": "Hypothetical profit per sale before common expenses",
       "columns": [
-        "Would buy the pack",
-        "Free pack cost",
-        "Discount cost"
+        "Customer",
+        "₹4,000 discount",
+        "Free accessories"
       ],
       "rows": [
         [
-          "0 of 10",
-          "₹30,000",
-          "₹40,000"
+          "A — car only",
+          "₹16,000",
+          "₹17,000"
         ],
         [
-          "3 of 10",
-          "₹39,000",
-          "₹40,000"
-        ],
-        [
-          "4 of 10",
-          "₹42,000",
-          "₹40,000"
-        ],
-        [
-          "10 of 10",
-          "₹60,000",
-          "₹40,000"
+          "B — car and pack",
+          "₹19,000",
+          "₹17,000"
         ]
       ]
     }
