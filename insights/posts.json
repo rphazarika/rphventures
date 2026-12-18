@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-18",
+    "category": "Service",
+    "format": "Quick Insight",
+    "title": "Twelve cars came back. How many had the same complaint?",
+    "summary": "Separating repeat complaints from visits for unrelated work helps the service manager identify which repairs need closer attention.",
+    "image": "service",
+    "paragraphs": [
+      "Your service manager notices that 12 cars have returned to the workshop shortly after repair. Should all 12 be treated as repeat repair cases? First check why each customer came back.",
+      "Consider a hypothetical example. The workshop repaired and delivered 100 different cars in one week. Each car was then tracked for 14 days from its delivery date.",
+      "During those 14 days, 12 of the 100 cars returned. Seven came back for unrelated work. Five came back because the customer reported the same complaint again.",
+      "If you count all 12 cars, the return rate is 12%. But only five cars returned with the same complaint. That is 5% of the original 100 cars.",
+      "Even those five cases do not automatically mean poor workmanship. The service manager should compare the original job card with the new complaint and establish why the problem returned. If several complaints were not recorded clearly, ask advisers to confirm the exact complaint with the customer before assigning the job.",
+      "Ask the service manager to review these cases weekly and act on the causes identified. After the next group of repaired cars has completed its own 14-day tracking period, compare the percentage returning with the same complaint, not just the number of visits. Make sure complaints are still being recorded correctly."
+    ],
+    "headings": {
+      "1": "A simple example",
+      "4": "Find out why",
+      "5": "Check the next group"
+    },
+    "takeaway": "Review returns for the same complaint separately from unrelated workshop visits.",
+    "sources": []
+  },
+  {
     "date": "2026-12-17",
     "category": "Sales",
     "format": "Management Perspective",
