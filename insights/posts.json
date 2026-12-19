@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-19",
+    "category": "Spare Parts",
+    "format": "Quick Insight",
+    "title": "Only four pieces sold. Should you order just four?",
+    "summary": "Recording parts requests that could not be supplied helps managers see demand that the sales report misses.",
+    "image": "parts",
+    "paragraphs": [
+      "A parts manager is preparing next month's order. Only four pieces of a particular spare part were sold this month. Should the manager order four more? First check how many customers actually asked for the part.",
+      "Consider a hypothetical example. During the month, ten different customers each wanted one piece of this part. The counter supplied one piece to each of four customers. The other six could not buy it because the part was out of stock.",
+      "The sales report shows four pieces sold. The counter received requests for ten pieces. Only four out of ten requests were supplied immediately, giving an immediate availability rate of 40%.",
+      "Ordering on the basis of sales alone could repeat the shortage. But ordering ten pieces automatically may also be wrong. Check confirmed pending requirements, stock already on order and whether any unusual event increased demand.",
+      "Ask the parts manager to select ten parts that frequently go out of stock. For four weeks, record genuine requests and whether each was supplied immediately. Count a repeat enquiry for the same requirement only once.",
+      "Review and adjust the orders for those parts. During the next comparable four weeks, measure the percentage of requests supplied immediately and the value of stock left over. Aim for better availability without building unnecessary stock."
+    ],
+    "headings": {
+      "1": "Sales and actual requests",
+      "3": "Decide what to order",
+      "4": "Test the change"
+    },
+    "takeaway": "Include genuine unfulfilled demand when reviewing order quantities for frequently unavailable parts.",
+    "sources": []
+  },
+  {
     "date": "2026-12-18",
     "category": "Service",
     "format": "Quick Insight",
