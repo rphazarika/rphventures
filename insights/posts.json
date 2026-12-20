@@ -1,5 +1,90 @@
 [
   {
+    "date": "2026-12-20",
+    "category": "Used Cars",
+    "format": "RPHV Deep Dive",
+    "title": "Should every exchange car go to the retail showroom?",
+    "summary": "A higher used-car selling price does not always mean higher earnings for the dealership once preparation costs and workshop capacity are considered.",
+    "image": "used",
+    "paragraphs": [
+      "A new-car customer leaves his old car with the dealership as part of an exchange. The used-car manager has two options. He can sell the car to another vehicle trader this week or prepare it and sell it directly to a retail customer.",
+      "The expected retail price is much higher. The manager wants to keep the car. The workshop manager, however, has a full schedule. Which decision is better for the dealership as a whole?",
+      "The answer depends on how much extra the dealership can earn by selling directly to a customer, and what it must give up to earn that extra amount. The difference between the two selling prices is not the difference between the earnings.",
+      "Consider a hypothetical car that the dealership has acquired for ₹3,60,000. Assume that the new-car sale is already complete and its earnings will not change, whichever route the used-car manager chooses.",
+      "Option A is to sell the exchanged car to another vehicle trader. The trader has offered ₹3,80,000. The dealership will spend ₹2,000 on the work involved in completing this sale.",
+      "Subtract the acquisition cost of ₹3,60,000 and the selling cost of ₹2,000 from ₹3,80,000. The dealership earns ₹18,000 before its common expenses (such as office rent).",
+      "Option B is to sell directly to a retail customer. The used-car manager expects a price of ₹4,25,000. The workshop estimates that preparing the car will cost the dealership ₹18,000. The used-car team expects another ₹7,000 in direct selling costs.",
+      "Subtract all three costs from the expected selling price: ₹3,60,000 for the car, ₹18,000 for preparation and ₹7,000 for selling. The amount left is ₹40,000 before common expenses. For simplicity, these figures exclude taxes, and we assume that other direct costs are the same or already included.",
+      "The retail price is ₹45,000 higher than the trader's offer, but the expected extra earnings are only ₹22,000. That is ₹40,000 minus ₹18,000. The other ₹23,000 goes towards the additional costs of the retail route.",
+      "On these assumptions, retailing the car is the better choice. But the dealer principal should remember that the trader's offer is available now, while the retail price is still an estimate. If the dealership chooses to retail the car, it has to turn that estimate into an actual sale.",
+      "This is where the sales, used-car and service teams need to discuss the same vehicle. The new-car sales team may consider the exchange completed. The used-car manager may be looking at expected earnings. The workshop team may be looking at how much work it already has on hand.",
+      "Suppose preparing this car needs six hours of workshop time. The service manager can accommodate it during a quieter period without affecting any customer repair jobs. There is no need to deduct an extra amount for lost workshop business in this case. The first calculation remains valid.",
+      "Now consider a different situation. The workshop is fully occupied. Giving the used car six hours means that some paying customer work cannot be accepted at all. Suppose that work would have earned the dealership ₹12,000 after its own direct costs.",
+      "The retail route still earns ₹40,000 on the used car. But the dealership as a whole gives up ₹12,000 from the workshop. After allowing for this lost business, the benefit is equivalent to ₹28,000. That is still ₹10,000 more than selling the car to the trader.",
+      "The ₹12,000 should not be deducted merely because workshop staff are busy. If the customer jobs can be moved to another available period and completed without losing business, the dealership has not necessarily lost those earnings. The service manager must establish what would actually happen.",
+      "The accounts team also has a role in making the comparison fair. Suppose the workshop raises an internal bill of ₹25,000 for preparing the car, but the actual preparation cost to the dealership is the ₹18,000 used in our example. The extra ₹7,000 is not money earned from an outside customer.",
+      "The workshop can record its internal bill for departmental reporting. But if you are deciding what is best for the entire dealership, count the actual ₹18,000 once. Do not mistake money transferred from the used-car department to the workshop for an additional earning from outside the business.",
+      "There is another uncertainty. A car expected to fetch ₹4,25,000 might actually sell for ₹4,05,000. The used-car manager may have been relying on advertised prices rather than actual completed sales of comparable cars.",
+      "With the same costs, selling at ₹4,05,000 leaves only ₹20,000. That is just ₹2,000 more than the trader's offer would have earned. If the workshop also loses ₹12,000 from paying customer jobs, the overall benefit falls to ₹8,000. In that situation, selling to the trader would have been better by ₹10,000.",
+      "At what retail price would both routes earn the same amount if there is no lost workshop business? Add ₹3,60,000 for acquisition, ₹18,000 for preparation, ₹7,000 for selling and ₹18,000 to match the earnings from the trader. The answer is ₹4,03,000. Below that price, the trader's offer is better on these assumptions.",
+      "If the workshop really stands to lose ₹12,000 in customer business, the equivalent retail price rises to ₹4,15,000. These two figures help the dealer principal ask a more useful question: how confident are we that the car will sell above the relevant price?",
+      "The used-car manager should check actual previous sales of similar cars, considering their age, condition and variant. A strong customer enquiry for this particular car may also support the estimate. If the evidence does not support the price, change the estimate rather than defending the original decision.",
+      "The manager should also note when the trader's offer expires and how long a retail sale might take. Selling directly may mean that the money remains tied up for longer. If holding the car creates additional costs, include those costs before making the comparison.",
+      "Of course, some cars may be especially suitable for the dealership's customers. Others may not fit its retail business. There is no need to adopt one rule for every exchange car.",
+      "Ask the used-car manager to maintain a simple route selection sheet for the next 20 exchanged cars. For each car, obtain a genuine trader offer where possible. Record the expected retail price, expected direct preparation and selling costs, and the time needed from the workshop.",
+      "The service manager should confirm whether preparation can be scheduled without losing customer work. The accounts manager should check actual costs, including any extra expenses incurred while holding or selling the vehicle. The dealer principal can then approve the preferred route for each car.",
+      "Review the results after 30 days. Compare the actual amount earned with the original estimate for each completed sale. For cars sold to retail customers, also calculate what the dealership would have earned from the recorded trader offer, after subtracting the original acquisition cost and expected trader selling costs. Record any customer workshop work lost because of preparation.",
+      "Keep unsold cars visible as a separate group in the review. Do not treat their expected earnings as earned money. Check them again as they sell. If retail sales repeatedly fall below the original trader alternative, find out whether price estimates, preparation costs or workshop scheduling caused the difference.",
+      "The aim is not to maximise used-car retail numbers or workshop billing in isolation. It is to choose the route that produces better results for the dealership, based on evidence available before deciding and verified against what actually happened."
+    ],
+    "headings": {
+      "3": "Compare the two selling routes",
+      "9": "An estimate is not a completed sale",
+      "10": "Can the workshop spare the time?",
+      "15": "Look at the dealership's actual costs",
+      "17": "What if the retail price falls?",
+      "24": "A practical test for the next 20 cars"
+    },
+    "table": {
+      "after": 8,
+      "caption": "Hypothetical earnings comparison before common expenses and lost workshop business",
+      "columns": [
+        "Item",
+        "Trader sale",
+        "Retail sale"
+      ],
+      "rows": [
+        [
+          "Selling price",
+          "₹3,80,000",
+          "₹4,25,000"
+        ],
+        [
+          "Acquisition cost",
+          "₹3,60,000",
+          "₹3,60,000"
+        ],
+        [
+          "Preparation cost",
+          "₹0",
+          "₹18,000"
+        ],
+        [
+          "Selling cost",
+          "₹2,000",
+          "₹7,000"
+        ],
+        [
+          "Amount left",
+          "₹18,000",
+          "₹40,000"
+        ]
+      ]
+    },
+    "takeaway": "Ask the used-car manager to compare a genuine trader offer with realistic retail earnings and workshop capacity before selecting the sales route for each exchanged car.",
+    "sources": []
+  },
+  {
     "date": "2026-12-19",
     "category": "Spare Parts",
     "format": "Quick Insight",
