@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-21",
+    "category": "Accounts",
+    "format": "Quick Insight",
+    "title": "Warranty repairs are done. Have the claims been sent?",
+    "summary": "Separating warranty claims that are awaiting submission from those already submitted helps the dealership act on delays it can control.",
+    "image": "accounts",
+    "paragraphs": [
+      "The workshop has completed several warranty repairs, but the dealer principal wants to know why the money has not arrived. Before following up for payment, check whether the claims have actually been submitted.",
+      "Consider a hypothetical example. During a week, the workshop completes 12 eligible warranty jobs with expected claim amounts totalling ₹1,20,000.",
+      "By Friday, eight claims worth ₹80,000 have been submitted to the manufacturer. Four claims worth ₹40,000 are still being prepared.",
+      "There is no claim with the manufacturer to follow up on for those four jobs. The warranty executive must find out what is missing and complete the submissions. For the eight submitted claims, accounts should check their approval status and whether payment is due.",
+      "Ask the accounts manager to maintain a weekly list of completed warranty jobs with the warranty executive. Record the expected amount, date of completion, date of submission and any action pending.",
+      "For each eligible job, check whether its claim was submitted within seven days of completion. Compare the percentage across successive weeks, after every job has had seven days. Also check whether a larger share of submitted claims is being returned for correction, using the same review period."
+    ],
+    "headings": {
+      "1": "A simple example",
+      "4": "A weekly check"
+    },
+    "takeaway": "Review completed warranty jobs awaiting claim submission separately from submitted claims every week, and assign an owner to each pending action.",
+    "sources": []
+  },
+  {
     "date": "2026-12-20",
     "category": "Used Cars",
     "format": "RPHV Deep Dive",
