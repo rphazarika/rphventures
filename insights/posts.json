@@ -1,5 +1,77 @@
 [
   {
+    "date": "2026-12-22",
+    "category": "Management",
+    "format": "Management Perspective",
+    "title": "Everyone attended training. Why is the manager still correcting quotations?",
+    "summary": "A dealer principal can judge whether training is helping by checking how well employees perform routine tasks on their own, rather than counting training sessions.",
+    "image": "coaching",
+    "paragraphs": [
+      "The sales manager returns from a meeting. Three consultants are waiting for him to correct their vehicle quotations before giving them to customers. All three attended training last week. Should the manager organise another training session?",
+      "Before deciding, he needs to find out what the team can do without help. Attending training and learning to perform a task correctly are two different things.",
+      "Consider a hypothetical dealership. Its sales manager checks 20 routine quotations prepared by his team in one week. These are for standard vehicle purchases, without exchange offers or unusual customer requirements.",
+      "He defines a correct quotation as one that shows the requested model and variant, uses the latest approved price list, records the customer's selected options and adds up correctly. The team must also follow the dealership's normal approval process.",
+      "Only eight of the 20 quotations are correct when first prepared without help. Another ten need the manager's help or corrections before they are given to customers. Two are given to customers with mistakes that the manager discovers during a later review.",
+      "A total of 18 quotations reached customers without errors. That is 90%. But only eight of the 20 were prepared correctly without help on the first attempt. That is 40%.",
+      "The manager has done a good job of preventing most errors from reaching customers. But the team is still depending heavily on him. If he looks only at the final accuracy rate, he may miss this problem.",
+      "Instead of repeating the entire training session, the sales manager sits with the staff and examines the mistakes. Suppose he finds that several people are referring to an old price list, while others are missing items selected by the customer.",
+      "These are different problems. If an employee can prepare an accurate quotation with the current price list, the answer is to make the correct list easy to find and remove the outdated copies from use. Another lecture on quotation preparation may not help.",
+      "If another employee has the right information but repeatedly misses customer requirements, give that person a few practice quotations and review the mistakes together. Ask the employee to prepare a fresh quotation independently, rather than simply copying the manager's corrected version.",
+      "Now suppose the manager checks 20 comparable quotations in a later week. Fifteen are prepared correctly without help on the first attempt. Four need help or corrections before issue, and one reaches a customer with a mistake.",
+      "The first-attempt accuracy has improved from 40% to 75%. Final accuracy has moved from 90% to 95%. The manager had to help with six fewer quotations before issue, even though the number of quotations checked remained the same.",
+      "Suppose the manager spends five minutes helping with each of those quotations. His time spent on this extra help falls from 50 minutes to 20 minutes for the 20 quotations. That saves half an hour, apart from any separate time spent on normal approvals and reviewing errors discovered later.",
+      "Does this prove the training was successful? Not by itself. Perhaps the later week had mostly simpler quotations, or the team had fewer distractions. The new price list arrangement may also have contributed more than the coaching.",
+      "Compare quotations of similar complexity and check whether the same employees can repeat the improvement. Look at which mistakes have disappeared and which ones remain. If errors continue even among experienced staff, investigate the information or process they are working with.",
+      "The dealer principal can ask the sales manager to check the first 20 routine quotations prepared by the team each week for the next month. Record the first version, note whether help was needed, and check the version given to the customer.",
+      "Review first-attempt accuracy and final accuracy together. The aim is not to stop consultants asking questions or bypass dealership approvals. It is to help them handle familiar tasks correctly while continuing to seek help when they genuinely need it."
+    ],
+    "headings": {
+      "2": "What should we measure?",
+      "7": "Find the reason for the mistakes",
+      "10": "Check what changed",
+      "13": "Was coaching really the reason?",
+      "15": "A weekly review for the dealer principal"
+    },
+    "table": {
+      "after": 11,
+      "caption": "Hypothetical comparison of 20 routine quotations in each week",
+      "columns": [
+        "Result",
+        "Before",
+        "After"
+      ],
+      "rows": [
+        [
+          "Correct on first attempt without help",
+          "8",
+          "15"
+        ],
+        [
+          "Needed help or correction before issue",
+          "10",
+          "4"
+        ],
+        [
+          "Issued with an error",
+          "2",
+          "1"
+        ],
+        [
+          "First-attempt accuracy",
+          "40%",
+          "75%"
+        ],
+        [
+          "Final accuracy",
+          "90%",
+          "95%"
+        ]
+      ]
+    },
+    "takeaway": "Ask the sales manager to track first-attempt quotation accuracy and final accuracy every week, then coach staff on the specific mistakes that remain.",
+    "sources": []
+  },
+  {
     "date": "2026-12-21",
     "category": "Accounts",
     "format": "Quick Insight",
