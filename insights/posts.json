@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-23",
+    "category": "Sales",
+    "format": "Quick Insight",
+    "title": "Eight cars in the yard. How many can you actually offer?",
+    "summary": "The number of vehicles physically present in a dealership is not necessarily the number available to promise to new customers.",
+    "image": "sales",
+    "paragraphs": [
+      "A customer wants a particular model, variant and colour. The sales consultant sees eight matching cars in the yard and promises quick delivery. But are all eight available for a new booking?",
+      "Consider a hypothetical dealership. Four of the eight cars are already allotted to customers who have booked but not yet been billed. Another two have been billed to customers and are awaiting delivery. The remaining two are ready and have not been allotted to anyone.",
+      "Eight cars are physically present, but six are already committed. Only two can be offered to new customers. If three new customers are each promised a car from stock, at least one promise cannot be met from the current uncommitted stock.",
+      "The sales manager should maintain a shared vehicle-wise list using the unique chassis number of each car. Whenever a car is allotted, billed or delivered, update its status. Mark a vehicle available again only after confirming that its previous commitment has been released.",
+      "Check the last 20 bookings where delivery from existing stock was promised. How many were for vehicles already committed to another customer at the time of the promise? Compare with the next 20 after introducing the shared list. If past records are incomplete, start measuring now. Aim for zero double commitments."
+    ],
+    "headings": {
+      "1": "Available or already committed?",
+      "3": "A simple sales control"
+    },
+    "takeaway": "Before promising delivery from existing stock, check the specific vehicle's availability and record its allotment as soon as it is confirmed.",
+    "sources": []
+  },
+  {
     "date": "2026-12-22",
     "category": "Management",
     "format": "Management Perspective",
