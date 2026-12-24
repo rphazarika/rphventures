@@ -1,5 +1,71 @@
 [
   {
+    "date": "2026-12-24",
+    "category": "Service",
+    "format": "Management Perspective",
+    "title": "The workshop found additional work. Did the customer get an estimate?",
+    "summary": "Before judging a service adviser's ability to sell additional work, check whether genuinely needed work was explained to the customer and offered with a clear estimate.",
+    "image": "service",
+    "paragraphs": [
+      "The service manager notices that technicians have reported additional work on several vehicles, but very little of that work appears on the final bills. He thinks the service advisers are not convincing customers. Is that really the problem?",
+      "Before asking advisers to sell more, find out whether the workshop's findings reached the customer in the first place. A customer cannot make an informed decision about work that has not been clearly explained.",
+      "Consider a hypothetical workshop. During one week, technicians identify additional work on 60 different vehicles after the initial service estimate has been agreed. To keep the example simple, assume there is one genuine, documented recommendation on each vehicle.",
+      "The service manager checks the records. For only 30 of those vehicles, the customer received an explanation of the finding and an estimate. Of those 30 customers, 18 approved the work.",
+      "Of the 18 approvals, the workshop completed and billed 15 by vehicle delivery. The other three customers agreed to have the work done on another visit.",
+      "Looking only at the bills, the manager sees 15 completed additional jobs out of 60 recommendations. That is 25%. But this figure does not tell him where the opportunity was lost.",
+      "Only half of the 60 customers received an estimate. Of the 30 who did, 18 accepted it. That is 60%. The first problem to investigate is why the remaining 30 customers did not receive an estimate at all.",
+      "Suppose the service manager finds that technicians noted the recommendations on their job cards but the advisers did not see those notes in time to prepare the estimates. In that case, giving advisers another session on selling skills would not address the main problem.",
+      "Try a simple change. Have the workshop supervisor send each properly documented recommendation to the responsible adviser as soon as it is identified. The adviser should record whether the customer received an explanation and an estimate, and what the customer decided.",
+      "Now imagine that in a comparable week, there are again 60 vehicles with one genuine recommendation each. This time, 50 customers receive an explanation and estimate. Suppose the acceptance rate stays at 60%. That would mean 30 customers approve the work, compared with 18 earlier.",
+      "Those 12 additional approvals do not automatically mean 12 extra jobs will be billed that week. Suppose nine of those extra jobs are completed during the visit, in addition to the original 15. If the labour charge averages ₹1,000 for each of the nine, the extra labour billing is ₹9,000 before taxes. That is revenue, not profit.",
+      "However, the manager must not assume that all 30 customers who previously received no estimate were ready to buy. Perhaps some recommendations were unclear, the customer could not be reached, or the work was better planned for a later visit. The improved process may show that the acceptance rate is lower than expected.",
+      "Before introducing targets, check a few of the original recommendations with the workshop supervisor. Were they supported by the inspection findings? Was the proposed work appropriate? The aim is to give customers useful information, not to create extra work merely to increase billing.",
+      "For the next four weeks, ask the service manager to review each documented additional-work recommendation separately. Record whether a clear estimate was given, whether the customer approved, declined or deferred the work, and whether approved work was completed.",
+      "Compare the percentage of recommendations for which customers received an estimate and the percentage of estimated recommendations that were approved. Also check customer complaints about additional work and ensure that only authorised work is billed. If more estimates are given but acceptance falls, review the relevance and clarity of the recommendations before recommending further changes.",
+      "The dealer principal should judge the team on whether customers received a proper opportunity to decide. Better communication and suitable recommendations matter more than a target that encourages advisers to sell work that is not needed."
+    ],
+    "headings": {
+      "2": "Follow the work from inspection to billing",
+      "7": "Find where the information stops",
+      "9": "What could better communication achieve?",
+      "11": "Check the quality of the recommendation",
+      "13": "A four-week test"
+    },
+    "table": {
+      "after": 6,
+      "caption": "Hypothetical workshop results for 60 vehicles",
+      "columns": [
+        "Stage",
+        "Vehicles",
+        "Share of all 60"
+      ],
+      "rows": [
+        [
+          "Work recommended",
+          "60",
+          "100%"
+        ],
+        [
+          "Estimate given",
+          "30",
+          "50%"
+        ],
+        [
+          "Work approved",
+          "18",
+          "30%"
+        ],
+        [
+          "Work completed and billed",
+          "15",
+          "25%"
+        ]
+      ]
+    },
+    "takeaway": "Have the service manager measure how many genuine workshop recommendations are communicated with an estimate before setting additional-work sales targets.",
+    "sources": []
+  },
+  {
     "date": "2026-12-23",
     "category": "Sales",
     "format": "Quick Insight",
