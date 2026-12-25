@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-25",
+    "category": "Spare Parts",
+    "format": "Quick Insight",
+    "title": "Before ordering a part, check what the other branch has",
+    "summary": "Checking the stock available for transfer across branches can reduce fresh purchases without creating shortages at the sending branch.",
+    "image": "warehouse",
+    "paragraphs": [
+      "The parts manager at one branch needs six pieces of a particular spare part and is about to place an order. Another branch in the same dealership group has ten pieces. Should all six be transferred?",
+      "Consider a hypothetical example. The second branch already needs four of its ten pieces for confirmed customer orders. Based on expected demand until the next supplier delivery, it wants to keep another two pieces. Only four pieces are available for transfer.",
+      "If the first branch takes those four and purchases the remaining two, the group's immediate supplier order falls from six pieces to two. At a purchase price of ₹500 per piece, the fresh purchase falls from ₹3,000 to ₹1,000. That means ₹2,000 less in fresh purchases before transfer expenses, not ₹2,000 more in profit.",
+      "Before approving supplier orders, ask the group parts manager to check stock, existing customer commitments and expected local demand at other branches. Also check whether a transfer can arrive in time and what it would cost.",
+      "Review the next 20 orders for parts that are also stocked elsewhere. Record the quantities transferred, fresh purchases avoided and any shortages at the sending branches before replenishment. Also check whether the receiving branches met customer requirements on time. The test is whether the group can buy less without affecting customers."
+    ],
+    "headings": {
+      "1": "How much stock can be spared?",
+      "3": "Check before buying"
+    },
+    "takeaway": "Review transferable stock across branches before approving fresh supplier orders for parts held elsewhere.",
+    "sources": []
+  },
+  {
     "date": "2026-12-24",
     "category": "Service",
     "format": "Management Perspective",
