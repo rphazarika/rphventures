@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-26",
+    "category": "Used Cars",
+    "format": "Quick Insight",
+    "title": "Is the exchange car still in the condition you valued?",
+    "summary": "Checking an exchange car again when it arrives helps the dealership identify changes since its first valuation and avoid unexpected preparation costs.",
+    "image": "handover",
+    "paragraphs": [
+      "A customer brings an exchange car to the dealership ten days after its valuation. The sales consultant has discussed the exchange price with the customer. But the used-car team notices a dent not recorded earlier. Should it accept the car based on the original inspection?",
+      "The original valuation reflects the condition of the car at that time. Consider a hypothetical example. At the first inspection, the team estimated ₹8,000 to prepare the car for resale. Both keys were recorded as available and no dent was noted.",
+      "At handover, repairing the dent is estimated to cost ₹5,000 and replacing a missing second key another ₹3,000. The expected preparation cost rises from ₹8,000 to ₹16,000. If the purchase price, selling price and other costs remain unchanged, the extra ₹8,000 reduces the dealership's expected earnings by ₹8,000.",
+      "Do not assume the customer is responsible for every difference. The dent may have been missed during the original inspection. Compare the records, establish what has changed and discuss any discrepancy fairly before completing the purchase.",
+      "Ask the used-car manager to check the next 20 exchange cars again at handover. Record any differences from the original appraisal and the final preparation estimate at purchase. Compare actual preparation costs with that estimate. Check whether fewer cars exceed their estimates than among the previous 20 comparable acquisitions."
+    ],
+    "headings": {
+      "1": "When the condition changes",
+      "3": "Check again at handover"
+    },
+    "takeaway": "Require a fresh condition check against the original appraisal before accepting an exchange car.",
+    "sources": []
+  },
+  {
     "date": "2026-12-25",
     "category": "Spare Parts",
     "format": "Quick Insight",
