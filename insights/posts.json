@@ -1,5 +1,99 @@
 [
   {
+    "date": "2026-12-27",
+    "category": "Accounts",
+    "format": "RPHV Deep Dive",
+    "title": "Parts sales increased, but cash fell. Where did the money go?",
+    "summary": "A simple comparison of parts sales, purchases and stock shows why a growing spare parts business can still need more cash, and what accounts, parts and service teams should check together.",
+    "image": "meeting",
+    "paragraphs": [
+      "At the monthly review, a dealer principal sees that spare parts sales have increased. Even the gross profit on parts has improved. But the accounts manager reports that parts purchases are using more cash. Should the dealer principal ask the parts manager to stop buying stock?",
+      "Not before understanding where the money went. A dealership can earn more on the parts it sells while spending even more on parts it has not sold. Accounts and parts managers need to look at sales, costs, cash and stock together.",
+      "Gross profit on parts is the amount billed for parts less the purchase cost of those particular parts. It does not deduct salaries, rent or other expenses. Cash available from parts trading, on the other hand, depends on when the dealership receives money from customers and pays its suppliers.",
+      "If a part is bought this month but remains unsold, its cost remains in stock in our simplified example. It is not part of the cost of parts sold this month, even if the supplier has been paid. Yet money has already left the dealership.",
+      "Consider a hypothetical dealership with a workshop and a retail parts counter. Let us compare two months. Ignore taxes, labour income, overheads, returns, stock adjustments and other business receipts and payments. Assume all parts sales are collected and purchases received and paid for in the same month.",
+      "In Month A, the dealership begins with stock costing ₹12 lakh. It purchases another ₹10 lakh of parts. During the month, it sells parts for ₹10 lakh. The purchase cost of the parts actually sold is ₹8 lakh.",
+      "Gross profit is ₹2 lakh. Closing stock is ₹12 lakh plus ₹10 lakh of purchases minus ₹8 lakh of parts sold. That leaves stock costing ₹14 lakh. Customer receipts and supplier payments are both ₹10 lakh, so there is no net cash movement from parts trading.",
+      "In Month B, the dealership begins with that same ₹14 lakh of stock. Parts sales rise to ₹15 lakh. The parts sold had cost the dealership ₹12 lakh. Gross profit is now ₹3 lakh. But the dealership purchases and pays for another ₹18 lakh of parts during the month.",
+      "Closing stock is now ₹14 lakh plus ₹18 lakh minus ₹12 lakh, or ₹20 lakh. The comparison is shown below.",
+      "Notice that sales and gross profit both increased by 50%. The gross profit as a percentage of sales remained at 20% in both months. Yet the parts transactions used ₹3 lakh more cash than they brought in during Month B. This is because the dealership spent ₹18 lakh on fresh purchases while receiving ₹15 lakh from sales.",
+      "Stock increased by ₹6 lakh during Month B. Of that amount, ₹3 lakh was covered by the gross profit earned through sales. The remaining ₹3 lakh represents cash used from the dealership under our assumptions. The dealership still earned a gross profit on the parts it sold.",
+      "Does higher stock mean the parts manager made a mistake? Suppose the service manager has several large jobs approved by customers for next month. The parts may have been ordered in advance to keep these jobs on schedule. Extra stock may also be needed if supplier deliveries are less frequent.",
+      "The accounts manager cannot decide whether stock is necessary by looking at its total value alone. The parts manager must identify which stock is allocated to confirmed jobs, which is held to meet expected demand, and which has no clear reason for being held at its current quantity.",
+      "Suppose the review links ₹4 lakh of the additional stock to approved jobs scheduled for next month. Another ₹2 lakh consists of parts with little or no recorded recent demand and no known pending requirement. These are hypothetical findings that must be established by checking individual items.",
+      "The first ₹4 lakh may be justified, subject to checking the job schedules and whether all the quantities are needed. The other ₹2 lakh needs a closer review before reordering those items. Even here, a part with no recent sales may have a genuine expected requirement. Check customer requests that could not previously be supplied, rather than treating sales history as the only evidence of demand.",
+      "Consider what would happen if the dealership had purchased only ₹14 lakh in Month B instead of ₹18 lakh, while selling the same parts at the same prices and costs. Closing stock would be ₹16 lakh instead of ₹20 lakh. Parts gross profit would remain ₹3 lakh. The difference between cash collected and cash paid would be positive ₹1 lakh, instead of negative ₹3 lakh.",
+      "This would leave ₹4 lakh more cash available. But it is not proof that the next order can be reduced by ₹4 lakh. If lower purchases prevent the workshop completing jobs or the counter supplying customers, sales and gross profit may fall.",
+      "Before drawing a conclusion in a real dealership, check how much was actually collected and paid. Suppose in Month B, ₹2 lakh of the ₹15 lakh billed to customers is still outstanding at month end. Assume the dealership has paid only ₹13 lakh of its ₹18 lakh purchases, with ₹5 lakh still due to suppliers. There were no payments or collections against earlier months in this variation.",
+      "Actual receipts and payments are both ₹13 lakh. The immediate cash difference is zero. But ₹5 lakh remains to be paid to suppliers and ₹2 lakh remains to be collected from customers for these transactions. A month without an immediate cash gap may still leave more payments to make later.",
+      "The accounts manager should prepare the comparison using the same start and end dates for all three departments. The parts team should confirm the cost of parts actually received, the cost of parts sold to outside customers, and opening and closing stock at purchase cost. Include parts sold through service invoices and at the counter, without counting an internal transfer to the workshop as another sale.",
+      "Then compare the calculated closing stock with the system records. Any unexplained difference needs investigation. The accounts team should separately reconcile actual receipts and supplier payments, including those relating to earlier months. These figures answer the cash question, which the sales report alone cannot answer.",
+      "Ask the parts manager to identify the ten part numbers contributing most to stock growth in rupees. For each, record receipts, issues, current stock, confirmed requirements, expected demand and pending supplier orders. Ask the service manager to verify parts set aside for upcoming jobs.",
+      "Use this list to decide whether individual fresh orders can be postponed, reduced or maintained. For items required for confirmed jobs, check when those jobs are expected to be completed. For stock with no clear demand, check whether the same quantities really need replenishment. Do not cancel genuine customer requirements merely to reduce the stock report.",
+      "At the end of the next month, the accounts manager should review purchase payments, customer receipts, gross profit on parts and closing stock with the parts and service managers. Divide the number of genuine parts requests supplied immediately by the total number of genuine requests, counting each distinct requirement once. Compare these figures with the preceding month and note any significant change in demand.",
+      "If stock growth slows and the cash position improves while gross profit and parts availability are maintained for comparable demand, the change is worth continuing. If parts availability falls or completed customer jobs decline because stock was unavailable, review the affected orders and restore quantities that are genuinely needed. If cash remains tight despite controlled stock purchases, investigate the timing of collections and supplier payments instead.",
+      "The objective is not the smallest warehouse or the highest stock value. It is to have the right parts available when customers need them, without unnecessary money tied up in stock. Profit, cash and stock tell different parts of that story."
+    ],
+    "headings": {
+      "2": "Profit is not the same as cash",
+      "4": "Compare two months",
+      "9": "Where the additional cash went",
+      "11": "Which additional stock is justified?",
+      "15": "Would a lower order have helped?",
+      "17": "Check when money actually moved",
+      "19": "Bring the three departments together",
+      "23": "How to know if the change worked"
+    },
+    "takeaway": "Ask accounts, parts and service managers to review the ten items contributing most to stock growth before approving the next month's parts orders, and check cash, gross profit and parts availability together.",
+    "sources": [],
+    "table": {
+      "after": 8,
+      "caption": "Hypothetical comparison of two consecutive months with all sales collected and purchases paid (₹ lakh)",
+      "columns": [
+        "Measure",
+        "Month A",
+        "Month B"
+      ],
+      "rows": [
+        [
+          "Opening stock",
+          "12",
+          "14"
+        ],
+        [
+          "Parts purchases",
+          "10",
+          "18"
+        ],
+        [
+          "Parts sales",
+          "10",
+          "15"
+        ],
+        [
+          "Cost of parts sold",
+          "8",
+          "12"
+        ],
+        [
+          "Gross profit",
+          "2",
+          "3"
+        ],
+        [
+          "Closing stock",
+          "14",
+          "20"
+        ],
+        [
+          "Cash receipts less payments",
+          "0",
+          "−3"
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-26",
     "category": "Used Cars",
     "format": "Quick Insight",
