@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-28",
+    "category": "Management",
+    "format": "Quick Insight",
+    "title": "An action is marked complete. Has the problem stopped?",
+    "summary": "At a dealership review, check whether an agreed action has improved the actual result before treating the original problem as resolved.",
+    "image": "coaching",
+    "paragraphs": [
+      "At the weekly review, the dealer principal notices that the daily performance report is often late. The branch manager agrees to circulate a new reporting timetable. At the next meeting, the action is marked complete because the timetable has been issued. But are the reports now arriving on time?",
+      "Consider a hypothetical branch where the report is due by 9 am every working day. In the five working days before the change, only two reports reached management by 9 am. In the next five working days, only three arrived on time.",
+      "The on-time reporting rate improved from 40% to 60%. The task of issuing the timetable is complete, but the reporting problem is not resolved.",
+      "Ask the branch manager to check what held up the two late reports. Suppose one department supplied its figures after 9 am. Another reminder to the person compiling the report may not help. Agree a realistic deadline with that department, leaving enough time to compile the report.",
+      "At the next review, keep the reporting problem open even though the timetable has been circulated. Have the branch manager track the next ten working days. Close the issue only if all ten reports arrive on time, with the required figures checked against the source records."
+    ],
+    "headings": {
+      "1": "Measure the result",
+      "3": "Check what is still going wrong"
+    },
+    "takeaway": "Separate completion of an assigned task from resolution of the problem it was meant to solve.",
+    "sources": []
+  },
+  {
     "date": "2026-12-27",
     "category": "Accounts",
     "format": "RPHV Deep Dive",
