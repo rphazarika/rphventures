@@ -1,5 +1,79 @@
 [
   {
+    "date": "2026-12-29",
+    "category": "Sales",
+    "format": "Management Perspective",
+    "title": "More enquiries, lower conversion. Are you counting the same buyer twice?",
+    "summary": "Distinguishing enquiry records from genuine buying opportunities helps a sales manager measure conversion correctly without losing the history of each customer's interactions.",
+    "image": "sales",
+    "paragraphs": [
+      "The dealer principal sees a rise in showroom and online enquiries. The marketing team is happy, but the sales manager is worried. The percentage of enquiries resulting in bookings has fallen. Is the team becoming less effective at selling cars, or has the way enquiries are counted changed?",
+      "Before changing targets or spending more on marketing, check how many separate purchase opportunities the team is handling. A customer may make an online enquiry, telephone the showroom and then visit it. If all three interactions are for the same intended purchase, they represent one opportunity to sell a car, not three.",
+      "This does not mean the second and third interactions are unimportant. Keep the history of each interaction, including its source. But for an enquiry-to-booking conversion measure, link them to the same buying opportunity.",
+      "Consider a hypothetical dealership comparing two months. In Month A, 100 enquiry records represent 100 separate buying opportunities. Twenty of those opportunities result in bookings within 30 days of the first enquiry. For simplicity, count each purchase opportunity and its booking once.",
+      "In Month B, the dealership records 160 enquiries. There are 24 bookings from this month's enquiries, also within 30 days of the first enquiry. The report calculates conversion as 24 divided by 160, or 15%, compared with 20% in Month A.",
+      "The sales manager reviews all 160 records. The team confirms that 40 are extra records of purchase opportunities already recorded in Month B. Counting each opportunity once leaves 120 genuine opportunities. The review also confirms that the 24 bookings belong to 24 different opportunities.",
+      "On this basis, Month B's conversion rate is 24 divided by 120, or 20%. The booking rate has not fallen at all. Genuine opportunities grew from 100 to 120, and bookings grew from 20 to 24. Both increased by 20%.",
+      "The additional records may have appeared because the dealership treats an online form and a showroom visit as two fresh enquiries. Suppose a customer first fills in a form for a particular model. When the customer visits the next day, a second consultant creates a fresh record without checking the first one.",
+      "Two consultants may now believe they are responsible for the same purchase, while the manager sees two prospects in the enquiry report. The problem is not necessarily poor selling. It may be that information from different channels is not being connected.",
+      "However, the manager should not simply combine every record with the same telephone number. Two members of a family may share a number but plan separate purchases. A business may have two separate purchase requirements. Conversely, a customer may use different numbers for the same purchase. Check the actual requirement before combining records.",
+      "Nor should the manager ignore a genuine decline in sales performance. If the review finds only 20 extra records rather than 40, Month B has 140 opportunities. The conversion rate is then 24 divided by 140, or approximately 17.1%. That would still be lower than Month A's 20%. Examine customer requirements, reasons for bookings not taking place and the availability of suitable models.",
+      "Ask the sales manager to review the next four weeks of new enquiries. Before creating a new opportunity, the consultant should check existing records and confirm whether the enquiry relates to the same intended purchase. If it does, add the new interaction to that record and keep one responsible consultant. Keep the original source and record later channels separately.",
+      "Once every opportunity in the four-week period has had 30 days to result in a booking, calculate conversion using unique opportunities. Apply the same method to a comparable earlier period, where records permit it. Divide the number of extra records found by all new enquiry records reviewed. Also check a sample of linked records for mistakes.",
+      "If duplicate entries fall without genuine enquiries being omitted, the report becomes more reliable. If conversion still falls after the correction, investigate the sales process rather than attributing the decline to duplicate data. The objective is a clear view of how many customers the dealership has a real chance to serve."
+    ],
+    "headings": {
+      "1": "Count the opportunity, not every interaction",
+      "3": "How the figures change",
+      "7": "Why duplicate records appear",
+      "9": "When two records should remain separate",
+      "11": "A four-week check"
+    },
+    "takeaway": "Ask the sales manager to link repeat enquiries for the same intended purchase to one opportunity and measure bookings against unique opportunities.",
+    "sources": [],
+    "table": {
+      "after": 6,
+      "caption": "Hypothetical example: bookings within 30 days of the first enquiry",
+      "columns": [
+        "Measure",
+        "Month A",
+        "Month B"
+      ],
+      "rows": [
+        [
+          "Enquiry records",
+          "100",
+          "160"
+        ],
+        [
+          "Duplicate records",
+          "0",
+          "40"
+        ],
+        [
+          "Genuine purchase opportunities",
+          "100",
+          "120"
+        ],
+        [
+          "Booked opportunities",
+          "20",
+          "24"
+        ],
+        [
+          "Reported conversion",
+          "20%",
+          "15%"
+        ],
+        [
+          "Corrected conversion",
+          "20%",
+          "20%"
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-28",
     "category": "Management",
     "format": "Quick Insight",
