@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-30",
+    "category": "Service",
+    "format": "Quick Insight",
+    "title": "Five cars each. Did both technicians do the same amount of work?",
+    "summary": "Counting cars alone can give a misleading picture of technician productivity when the work required on each car is different.",
+    "image": "service",
+    "paragraphs": [
+      "At the end of the day, two technicians have completed work on five cars each. The workshop manager gives both the same productivity rating. Is that fair? Before comparing their performance, check what work each technician was assigned.",
+      "The number of cars tells us how many vehicles were attended to. The planned labour hours tell us how much time the assigned work is expected to require. Both figures are useful, but they answer different questions.",
+      "Take a hypothetical example. Technician A completes five cars, each requiring a job expected to take one hour. That is five planned labour hours. Technician B completes two cars with one-hour jobs and three cars with two-hour jobs. That is eight planned labour hours.",
+      "Both completed five cars, but B completed eight hours of planned work against A's five. This does not automatically mean B is more efficient. We still need to check actual working time and the quality of work.",
+      "For one week, the workshop manager should record planned hours, actual hours spent and the quality check result for each completed job. Compare planned hours completed per actual hour worked, using comparable job standards. At the next review, check whether the revised report explains differences in workload and performance that car counts alone could not."
+    ],
+    "headings": {},
+    "takeaway": "Review planned labour hours, actual working time and quality together before rating technician productivity.",
+    "sources": []
+  },
+  {
     "date": "2026-12-29",
     "category": "Sales",
     "format": "Management Perspective",
