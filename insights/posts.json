@@ -1,5 +1,66 @@
 [
   {
+    "date": "2026-12-31",
+    "category": "Spare Parts",
+    "format": "Management Perspective",
+    "title": "Six boxes arrived. Did the system receive six pieces or sixty?",
+    "summary": "Checking the difference between the unit in which a part is purchased and the unit in which it is issued can prevent stock errors that a physical count alone cannot explain.",
+    "image": "bins",
+    "paragraphs": [
+      "The parts counter receives six boxes of clips from a supplier. Each box contains ten clips. The new stock in the system is only six pieces. During the next stock count, the team finds 60 clips. Is there really an unexplained surplus of 54 pieces? Or was the mistake made when the stock was received?",
+      "Before asking the storekeeper to explain the difference, check how the part is purchased, received and issued. A dealer may buy a part in boxes but issue it to the workshop one piece at a time. The supplier and the dealership can both use correct numbers in their own records, yet those numbers may refer to different units.",
+      "The important distinction is between the purchase unit and the stock unit. The purchase unit is what the supplier charges for. The stock unit is what the dealership counts and issues. When one box contains ten pieces, the relationship between the two must be clear to the employee entering the receipt and to the system.",
+      "Consider a hypothetical example. A dealership starts with no stock of a particular clip. It receives six boxes containing ten pieces each. The supplier charges ₹120 per box, so the total purchase value is ₹720. Assume there are no other costs or transactions affecting this example.",
+      "The correct quantity to add to a stock record maintained in pieces is 60. The corresponding purchase cost is ₹720 divided by 60, or ₹12 per piece. If the employee enters six as the number of pieces and ₹120 as the cost per piece, the total purchase value is still ₹720. A check of the total amount alone would not reveal the mistake.",
+      "Now suppose the workshop uses five clips. The correct remaining physical stock is 55 pieces. If the system started with six pieces and deducts five, it will show just one piece. A manager looking only at the system may think it is time to place another order, even though 55 clips are still in the store.",
+      "The error may also affect the reported cost of a job if the system uses that incorrect cost per piece. In this simple example, five clips should cost ₹60, not ₹600. That is why the purchase quantity and the cost per stock unit need checking together.",
+      "However, do not assume every shortage or surplus is a pack-size error. The supplier might have sent fewer boxes than invoiced. A similar-looking part might have been received under the wrong part number. The box size might also have changed. If the supplier has started packing eight pieces instead of ten, an old conversion setting can create an error even when staff follow the usual process.",
+      "To identify the cause, look at the actual packaging and count the contents. Compare them with the supplier invoice and the dealership's receipt record. Check any subsequent issues or returns. If the receipt quantity was correct but the physical balance is wrong, the investigation should move beyond the purchase unit.",
+      "The parts manager can start with 20 recent receipts of parts purchased in packs but issued individually, where the actual quantity received can be verified. For each receipt, record the part number, purchase unit, pieces per pack and stock unit. Check these against the invoice and receipt entry with the employee responsible for goods receipt. Where a conversion is wrong, have the responsible manager correct the setting and review affected transactions before making any stock adjustments.",
+      "For the next 20 receipts of similar items, compare the quantity and cost entered in the system with the actual quantities received and the corresponding purchase amounts. Count a receipt as correct only if both quantity and cost per stock unit are correct. The manager can compare the number of correct receipts out of 20 before and after the change. If discrepancies continue despite correct conversions, use the evidence to investigate delivery or transaction errors instead.",
+      "The objective is not simply to make the stock count match the system today. It is to make the next receipt right, so the same difference does not have to be investigated again."
+    ],
+    "headings": {
+      "2": "Boxes and pieces are different units",
+      "3": "What happens to quantity and cost?",
+      "7": "Could something else explain the difference?",
+      "9": "A practical check for the parts manager"
+    },
+    "takeaway": "Check 20 pack-based receipts for correct quantity and cost per stock unit, then repeat the check after correcting verified conversion errors.",
+    "sources": [],
+    "table": {
+      "after": 5,
+      "caption": "Hypothetical example: six boxes of ten clips, followed by an issue of five clips",
+      "columns": [
+        "Measure",
+        "Correct entry",
+        "Wrong entry"
+      ],
+      "rows": [
+        [
+          "Received quantity (pieces)",
+          "60",
+          "6"
+        ],
+        [
+          "Cost per piece",
+          "₹12",
+          "₹120"
+        ],
+        [
+          "Total receipt value",
+          "₹720",
+          "₹720"
+        ],
+        [
+          "Balance after issuing five pieces",
+          "55",
+          "1"
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-30",
     "category": "Service",
     "format": "Quick Insight",
