@@ -1,5 +1,23 @@
 [
   {
+    "date": "2027-01-01",
+    "category": "Used Cars",
+    "format": "Quick Insight",
+    "title": "Is that used car from 2022 or 2023?",
+    "summary": "Separately recording the manufacturing year and first registration year helps the used-car team describe vehicles accurately and avoid misleading comparisons.",
+    "image": "used",
+    "paragraphs": [
+      "A customer enquires about a used car advertised as a 2023 model. The appraisal sheet says the car was manufactured in December 2022. Is the advertisement wrong? First check which year the sales consultant is referring to.",
+      "The manufacturing date tells us when the car was made. The first registration date tells us when it was first registered. These dates can fall in different years. Neither date alone necessarily confirms the manufacturer's model year.",
+      "Consider a hypothetical example. Car A was manufactured in December 2022 and first registered in January 2023. Car B was manufactured and first registered in January 2023. Both have a 2023 first registration, but their manufacturing years differ.",
+      "For Car A, say manufactured in December 2022 and first registered in January 2023. State the model year separately only if verified. When comparing prices, also consider the actual variant, mileage and condition, rather than relying on a year label alone.",
+      "Ask the used-car manager to check the next 20 advertisements against verified vehicle records before publishing. Record and label the two dates separately. If a date cannot be established, mark it for review rather than guessing. Compare the number of advertisements with both dates correctly labelled out of 20 against the previous 20. Aim for every listing to pass this check."
+    ],
+    "headings": {},
+    "takeaway": "Verify and label the manufacturing year and first registration year separately before publishing used-car advertisements.",
+    "sources": []
+  },
+  {
     "date": "2026-12-31",
     "category": "Spare Parts",
     "format": "Management Perspective",
