@@ -1,5 +1,23 @@
 [
   {
+    "date": "2027-01-02",
+    "category": "Accounts",
+    "format": "Quick Insight",
+    "title": "Five bookings cancelled. What happened to the advances?",
+    "summary": "A cancelled vehicle booking and the settlement of its advance are two separate events that the sales and accounts teams need to reconcile.",
+    "image": "accounts",
+    "paragraphs": [
+      "The sales manager reports that five vehicle bookings were cancelled last week. The cases are closed in the sales system. But have the advances collected from those customers also been settled?",
+      "Cancellation of a booking does not tell us what happened to the money received. Even a refund approved by the manager is different from a refund actually made.",
+      "Consider a hypothetical example. Five customers had paid ₹10,000 each as a booking advance, totalling ₹50,000. Three customers have received refunds of ₹10,000 each. One customer has agreed to transfer the full advance to a fresh booking, and the transfer has been recorded. The fifth customer's refund of ₹10,000 has been approved but not yet paid.",
+      "Of the original ₹50,000, ₹30,000 has been refunded and ₹10,000 has been transferred to another booking. The remaining ₹10,000 still needs action. The accounts team should not mark all five cases as settled merely because the cancellations are complete.",
+      "Every week, ask the accounts manager and sales manager to match cancelled bookings with the original receipts, completed refunds and confirmed transfers. Record the person responsible and the agreed completion date for each pending case. Over the next four weeks, measure how many cases are settled by the agreed date out of all cases due that week. Also track the total amount remaining overdue."
+    ],
+    "headings": {},
+    "takeaway": "Review the settlement of advances separately from booking cancellations, using actual refund or transfer records.",
+    "sources": []
+  },
+  {
     "date": "2027-01-01",
     "category": "Used Cars",
     "format": "Quick Insight",
